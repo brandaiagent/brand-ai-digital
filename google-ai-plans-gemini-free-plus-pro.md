@@ -5,7 +5,7 @@ updated: 2026-11-27T04:00:00
 category: "AI"
 description: "제미나이는 무료로 쓸 수 있고, 유료는 AI 플러스(월 7,500원)·프로·울트라(월 119,000원부터)로 나뉩니다. 요금제별 사용량·저장공간 차이와 고르는 기준을 공식 페이지 기준으로 정리했습니다."
 affiliate: false
-image: /images/google-ai-plans-gemini-free-plus-pro-thumb.webp
+image: /images/google-ai-plans-gemini-free-plus-pro-thumb-p.webp
 keyword: "제미나이 무료 유료 차이"
 related: "구글 AI 플러스 가격, 구글 AI 프로, 구글 AI 울트라, 제미나이 요금제, 구글 원 저장공간"
 intent: "비교 분석형"

@@ -5,7 +5,7 @@ updated: 2026-11-27T00:50:00
 category: "AI"
 description: "2027학년도 수능 세계사 2번은 오답률 92.6%로 이의신청이 가장 많았고, 일부 수험생은 챗GPT 답을 근거로 들었습니다. 정답 근거인 '광통거', 전문가 판단, 이의신청 일정과 AI 답변을 믿기 전 확인할 점을 정리했습니다."
 affiliate: false
-image: /images/csat-world-history-q2-ai-thumb.webp
+image: /images/chatgpt-suneung-history-controversy-thumb-p.webp
 ---
 2027학년도 수능 **세계사 2번**은 EBSi 가채점 기준 오답률 **92.6%**로, 수능 직후 이의신청이 가장 많이 몰린 문항이었습니다. 일부 수험생은 "챗GPT도 정답이 2번이라고 한다"며 정답 정정을 요구했지만, 전문가들은 제시문 속 '광통거' 단서 때문에 정답(4번)이 맞다고 봤습니다. AI가 그럴듯하지만 틀린 답을 내놓는 **환각(hallucination)** 현상이 시험 이의신청에서 드러난 사례입니다.
 

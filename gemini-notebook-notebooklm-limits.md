@@ -5,7 +5,7 @@ updated: 2026-11-27T09:00:00
 category: "AI"
 description: "NotebookLM(현 Gemini Notebook)은 무료로 노트북 100개, 노트북당 소스 50개까지 씁니다. 요금제별 한도와 워터마크, 데이터 처리 방식을 구글 고객센터 기준으로 정리했습니다."
 affiliate: false
-image: /images/gemini-notebook-notebooklm-limits-thumb.webp
+image: /images/gemini-notebook-notebooklm-limits-thumb-p.webp
 keyword: "NotebookLM 무료 한도"
 related: "Gemini Notebook, NotebookLM 소스 개수, NotebookLM 요금제, 노트북LM 유료, 오디오 오버뷰"
 intent: "비교 분석형"

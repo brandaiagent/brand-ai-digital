@@ -5,7 +5,7 @@ updated: 2026-11-29T21:00:00
 category: "AI"
 description: "퍼플렉시티 무료(Standard) 요금제는 기본 검색은 사실상 무제한이지만 Pro 검색은 하루 3번, 리서치는 한 달 1번입니다. Pro·Education Pro($10)·Max 차이와 프로모션 체험 자동 갱신 주의점을 공식 도움말 기준으로 정리했습니다."
 affiliate: false
-image: /images/perplexity-free-vs-pro-limits-thumb.webp
+image: /images/perplexity-free-vs-pro-limits-thumb-p.webp
 keyword: "퍼플렉시티 무료 프로 차이"
 related: "퍼플렉시티 프로, 퍼플렉시티 요금제, 퍼플렉시티 교육용 할인, 퍼플렉시티 Pro 검색 횟수, 퍼플렉시티 무료체험 해지"
 intent: "제품 비교형"

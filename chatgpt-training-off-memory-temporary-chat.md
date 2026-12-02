@@ -5,7 +5,7 @@ updated: 2026-11-28T21:00:00
 category: "AI"
 description: "ChatGPT 개인 계정은 대화가 모델 학습에 쓰이는 설정이 기본으로 켜져 있습니다. 설정에서 학습을 끄는 법과 메모리 끄기, 임시 채팅의 차이를 OpenAI 고객센터 기준으로 정리했습니다."
 affiliate: false
-image: /images/chatgpt-training-off-memory-temporary-chat-thumb.webp
+image: /images/chatgpt-training-off-memory-temporary-chat-thumb-p.webp
 keyword: "ChatGPT 학습 끄기"
 related: "ChatGPT 데이터 제어, ChatGPT 메모리 끄기, ChatGPT 임시 채팅, 챗GPT 개인정보, 모델 개선 끄기"
 intent: "문제 해결형"

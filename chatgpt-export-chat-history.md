@@ -5,7 +5,7 @@ updated: 2026-11-29T08:55:00
 category: "AI"
 description: "ChatGPT 대화 기록은 설정의 데이터 제어에서 내보내기를 요청하면 최대 7일 안에 ZIP 링크로 옵니다. 링크 24시간 기한, 파일 여는 법, 다른 계정으로 옮길 때 안 되는 것까지 OpenAI 도움말 기준으로 정리했습니다."
 affiliate: false
-image: /images/chatgpt-export-chat-history-thumb.webp
+image: /images/chatgpt-export-chat-history-thumb-p.webp
 keyword: "ChatGPT 대화 내보내기"
 related: "ChatGPT 대화 기록 백업, 챗GPT 데이터 내보내기, conversations.json, ChatGPT 계정 옮기기, ChatGPT 내보내기 안 옴"
 intent: "문제 해결형"

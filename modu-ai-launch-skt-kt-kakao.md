@@ -5,7 +5,7 @@ updated: 2026-11-28T09:00:00
 category: "AI"
 description: "정부 '모두의 AI'는 12월 정식 출시를 앞두고 있고, 범용 챗봇 같은 기본 기능은 무료입니다. SKT 에이닷올·KT·카카오 서비스 차이와 아직 확정되지 않은 점을 보도 기준으로 정리했습니다."
 affiliate: false
-image: /images/modu-ai-launch-skt-kt-kakao-thumb.webp
+image: /images/modu-ai-launch-skt-kt-kakao-thumb-p.webp
 keyword: "모두의 AI 출시"
 related: "모두의 AI 무료, 에이닷올, 이음큐브, 톡톡박사, 모두의 AI 사용법"
 intent: "최신 정보 확인형"

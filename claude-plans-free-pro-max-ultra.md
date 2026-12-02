@@ -5,7 +5,7 @@ updated: 2026-11-30T09:10:00
 category: "AI"
 description: "클로드(Claude) 요금제는 무료, Pro(월 20달러), Max(월 100달러), Ultra(월 200달러)로 나뉩니다. Pro의 5시간·주간 한도, Max는 Pro의 5배, Ultra는 주간 10배라는 차이와 한도가 계산되는 방식을 Anthropic 공식 도움말로 정리했습니다."
 affiliate: false
-image: /images/claude-plans-free-pro-max-ultra-thumb.webp
+image: /images/claude-plans-free-pro-max-ultra-thumb-p.webp
 keyword: "클로드 요금제"
 related: "클로드 프로, 클로드 맥스, 클로드 울트라, 클로드 사용량 한도, 클로드 5시간 제한"
 intent: "제품 비교형"

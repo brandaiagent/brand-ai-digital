@@ -5,7 +5,7 @@ updated: 2026-11-27T01:20:00
 category: "AI"
 description: "챗GPT 개인 요금제 Free·Go·Plus·Pro에서 각각 무엇이 되는지 OpenAI 공식 요금제 페이지 기준으로 정리했습니다. 무료로 충분한 경우와 유료가 필요한 경우를 나눠 봅니다."
 affiliate: false
-image: /images/chatgpt-plans-free-go-plus-pro-differences-thumb.webp
+image: /images/chatgpt-plans-free-go-plus-pro-differences-thumb-p.webp
 ---
 챗GPT 개인 요금제는 **Free, Go, Plus, Pro** 네 가지입니다. 일상적인 질문과 글쓰기는 무료로도 충분하고, 파일 업로드·이미지 생성·딥 리서치를 자주 쓰거나 더 강한 추론 모델이 필요할 때 유료를 고려하면 됩니다. 아래는 2026년 11월 26일에 확인한 OpenAI 공식 요금제 페이지 내용입니다. 기능은 자주 바뀌니 가입 전에 한 번 더 확인하세요.
 
