@@ -9,8 +9,10 @@ image: /images/perplexity-free-vs-pro-limits-thumb-p.webp
 keyword: "퍼플렉시티 무료 프로 차이"
 related: "퍼플렉시티 프로, 퍼플렉시티 요금제, 퍼플렉시티 교육용 할인, 퍼플렉시티 Pro 검색 횟수, 퍼플렉시티 무료체험 해지"
 intent: "제품 비교형"
+type: "정리"
+basis: "Perplexity Help Center 자료"
 ---
-퍼플렉시티 무료(Standard) 요금제는 **기본 검색은 사실상 무제한**이지만, 여러 단계로 깊게 찾는 **Pro 검색은 하루 3번, 리서치(Research)는 한 달 1번**입니다. Perplexity 공식 도움말의 요금제 비교표 기준이며, 유료인 Pro부터는 이 횟수가 '평균 사용량 기준 주간·월간 한도'로 크게 늘어납니다.
+퍼플렉시티 무료(Standard) 요금제는 ==기본 검색은 사실상 무제한==이지만, 여러 단계로 깊게 찾는 ==Pro 검색은 하루 3번, 리서치(Research)는 한 달 1번==입니다. Perplexity 공식 도움말의 요금제 비교표 기준이며, 유료인 Pro부터는 이 횟수가 '평균 사용량 기준 주간·월간 한도'로 크게 늘어납니다.
 
 ## 무료와 Pro, 비교표로 보면
 
@@ -42,7 +44,7 @@ Perplexity 도움말 '어떤 요금제가 맞을까(Which Perplexity Subscriptio
 
 ## 학생이라면 Education Pro
 
-학생과 교사는 할인된 Education Pro를 고를 수 있습니다. 도움말 'Education Pro란?'에 따르면 가격은 **월 10달러**이고, 연간 결제를 고르면 월 환산액이 더 낮아집니다.
+학생과 교사는 할인된 Education Pro를 고를 수 있습니다. 도움말 'Education Pro란?'에 따르면 가격은 ==월 10달러==이고, 연간 결제를 고르면 월 환산액이 더 낮아집니다.
 
 조건이 몇 가지 있습니다. SheerID로 학생 또는 교직원 인증을 받아야 하고, 할인은 **perplexity.ai 웹 결제에서만** 적용됩니다. PayPal, 앱스토어, 구글 플레이로 결제한 구독에는 할인이 붙지 않아, 이 경우 기존 구독을 끝내고 같은 계정으로 웹에서 다시 구독해야 합니다. Education Pro는 Pro 기능 전체에 Pro 검색 무제한과 학습 모드(Learn Mode)가 들어 있습니다.
 

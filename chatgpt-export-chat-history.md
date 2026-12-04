@@ -9,8 +9,10 @@ image: /images/chatgpt-export-chat-history-thumb-p.webp
 keyword: "ChatGPT 대화 내보내기"
 related: "ChatGPT 대화 기록 백업, 챗GPT 데이터 내보내기, conversations.json, ChatGPT 계정 옮기기, ChatGPT 내보내기 안 옴"
 intent: "문제 해결형"
+type: "정리"
+basis: "OpenAI Help Center 자료"
 ---
-ChatGPT 대화 기록은 **설정 → 데이터 제어 → 데이터 내보내기**에서 요청하면 이메일이나 문자로 ZIP 파일 다운로드 링크가 옵니다. OpenAI 도움말 기준으로 내보내기는 최대 7일까지 걸릴 수 있고, 설정에서 요청한 경우 링크는 받은 뒤 24시간이 지나면 만료됩니다.
+ChatGPT 대화 기록은 ==설정 → 데이터 제어 → 데이터 내보내기==에서 요청하면 이메일이나 문자로 ZIP 파일 다운로드 링크가 옵니다. OpenAI 도움말 기준으로 내보내기는 최대 7일까지 걸릴 수 있고, 설정에서 요청한 경우 링크는 받은 뒤 24시간이 지나면 만료됩니다.
 
 ## ChatGPT 대화 내보내기, 어디서 누르나
 
@@ -26,9 +28,9 @@ OpenAI 도움말이 안내하는 경로는 기기마다 조금 다릅니다.
 
 ## 누가 쓸 수 있고, 누가 안 되나
 
-OpenAI 도움말에 따르면 설정에서 직접 내보내기는 **ChatGPT Free, Go, Plus, Pro**와 조건을 갖춘 ChatGPT Edu 워크스페이스에서 쓸 수 있습니다. 로그아웃 상태에서는 쓸 수 없습니다.
+OpenAI 도움말에 따르면 설정에서 직접 내보내기는 ==ChatGPT Free, Go, Plus, Pro==와 조건을 갖춘 ChatGPT Edu 워크스페이스에서 쓸 수 있습니다. 로그아웃 상태에서는 쓸 수 없습니다.
 
-회사에서 쓰는 **ChatGPT Business, Enterprise, ChatGPT for Healthcare** 워크스페이스는 스스로 내보내기가 지원되지 않습니다. 이 경우 워크스페이스 관리자에게 데이터 요청을 해야 합니다. 개인 계정을 회사·학교 워크스페이스로 옮기거나 합칠 계획이라면, 옮기기 전에 내보내기를 받아 내용까지 확인해 두라는 것이 OpenAI의 안내입니다. 개인 워크스페이스가 없어진 뒤에는 예전 링크를 열거나 새로 요청하지 못할 수 있기 때문입니다.
+회사에서 쓰는 ==ChatGPT Business, Enterprise, ChatGPT for Healthcare== 워크스페이스는 스스로 내보내기가 지원되지 않습니다. 이 경우 워크스페이스 관리자에게 데이터 요청을 해야 합니다. 개인 계정을 회사·학교 워크스페이스로 옮기거나 합칠 계획이라면, 옮기기 전에 내보내기를 받아 내용까지 확인해 두라는 것이 OpenAI의 안내입니다. 개인 워크스페이스가 없어진 뒤에는 예전 링크를 열거나 새로 요청하지 못할 수 있기 때문입니다.
 
 ## 받은 ZIP 파일 여는 법
 

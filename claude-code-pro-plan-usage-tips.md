@@ -9,14 +9,16 @@ image: /images/claude-code-pro-plan-usage-tips-thumb-p.webp
 keyword: "클로드 코드"
 related: "클로드 코드 요금제, Claude Code Pro, 클로드 코드 사용량, 클로드 코드 한도, 클로드 코드 compact"
 intent: "문제 해결형"
+type: "정리"
+basis: "Claude Help Center 자료"
 ---
-클로드 코드(Claude Code)는 **Pro, Max, Ultra 구독만으로** 터미널과 VS Code·JetBrains 같은 개발 도구에서 쓸 수 있습니다. Anthropic 도움말에 따르면 사용량은 **claude.ai 채팅과 같은 한도를 함께** 쓰기 때문에, 클로드 코드를 많이 쓰면 채팅에서 쓸 수 있는 양도 같이 줄어듭니다.
+클로드 코드(Claude Code)는 ==Pro, Max, Ultra 구독만으로== 터미널과 VS Code·JetBrains 같은 개발 도구에서 쓸 수 있습니다. Anthropic 도움말에 따르면 사용량은 ==claude.ai 채팅과 같은 한도를 함께== 쓰기 때문에, 클로드 코드를 많이 쓰면 채팅에서 쓸 수 있는 양도 같이 줄어듭니다.
 
 ## Pro 구독으로 연결하는 순서
 
 도움말 'Pro, Max, Ultra 요금제로 Claude Code 쓰기'가 안내하는 순서는 세 단계입니다.
 
-1. **구독 확인:** Pro·Max·Ultra 중 하나가 활성 상태인지 확인합니다. 없으면 claude.ai/upgrade에서 가입합니다.
+1. ==구독 확인:== Pro·Max·Ultra 중 하나가 활성 상태인지 확인합니다. 없으면 claude.ai/upgrade에서 가입합니다.
 2. **설치:** Claude Docs의 Claude Code 페이지에서 운영체제에 맞게 설치합니다.
 3. **로그인:** 처음 실행할 때 claude.ai와 **같은 계정**으로 로그인하면 구독이 연결됩니다. 이미 콘솔(종량제)로 로그인돼 있다면 클로드 코드 안에서 `/login`을 실행해 구독으로 바꿉니다.
 

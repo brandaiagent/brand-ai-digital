@@ -9,8 +9,10 @@ image: /images/gemini-notebook-notebooklm-limits-thumb-p.webp
 keyword: "NotebookLM 무료 한도"
 related: "Gemini Notebook, NotebookLM 소스 개수, NotebookLM 요금제, 노트북LM 유료, 오디오 오버뷰"
 intent: "비교 분석형"
+type: "정리"
+basis: "Google NotebookLM 고객센터·Google 자료"
 ---
-Gemini Notebook(이전 이름 NotebookLM)은 **무료로 노트북 100개, 노트북당 소스 50개**까지 쓸 수 있습니다. 구글 AI 요금제에 가입하면 한도가 늘어나 AI 플러스는 노트북 200개·소스 100개, AI 프로는 노트북 500개·소스 300개가 됩니다. 구글 NotebookLM 고객센터의 요금제 안내 페이지 기준이며, 구글은 이 한도가 바뀔 수 있다고 밝히고 있습니다.
+Gemini Notebook(이전 이름 NotebookLM)은 ==무료로 노트북 100개, 노트북당 소스 50개==까지 쓸 수 있습니다. 구글 AI 요금제에 가입하면 한도가 늘어나 AI 플러스는 노트북 200개·소스 100개, AI 프로는 노트북 500개·소스 300개가 됩니다. 구글 NotebookLM 고객센터의 요금제 안내 페이지 기준이며, 구글은 이 한도가 바뀔 수 있다고 밝히고 있습니다.
 
 ![Gemini Notebook 무료, Plus, Pro, Ultra 요금제별 노트북 수와 소스 수를 비교한 카드](/images/gemini-notebook-notebooklm-limits-01-limits.webp)
 
@@ -54,11 +56,11 @@ Gemini 구독 페이지에는 AI 프로의 Gemini Notebook이 AI 음성 개요(�
 
 구글 고객센터는 Gemini Notebook의 데이터가 보호되며, 사용자가 의견(좋아요·싫어요 등)을 제공하지 않는 한 학습에 쓰이지 않는다고 설명합니다. 의견을 보내면 그 상호작용의 질문, 업로드 내용, 답변 전체를 구글이 검토할 수 있습니다.
 
-회사나 학교 계정(Google Workspace, Workspace for Education)으로 쓰는 경우는 다릅니다. 이때는 업로드, 질문, 답변이 의견을 보내더라도 사람이 검토하지 않고 AI 모델 학습에도 쓰이지 않는다고 안내돼 있습니다. **업무 자료를 넣을 때는 개인 계정보다 회사 계정으로 쓰는 편이 안전**하다는 것이 이 글의 판단입니다.
+회사나 학교 계정(Google Workspace, Workspace for Education)으로 쓰는 경우는 다릅니다. 이때는 업로드, 질문, 답변이 의견을 보내더라도 사람이 검토하지 않고 AI 모델 학습에도 쓰이지 않는다고 안내돼 있습니다. ==업무 자료를 넣을 때는 개인 계정보다 회사 계정으로 쓰는 편이 안전==하다는 것이 이 글의 판단입니다.
 
 ## 상황별로 고르는 기준
 
-1. **가끔 자료를 요약한다:** 무료로 충분합니다.
+1. ==가끔 자료를 요약한다:== 무료로 충분합니다.
 2. **한 주제에 자료가 50개를 넘는다:** AI 플러스로 소스 100개까지 늘리는 것이 가장 저렴한 해결책입니다.
 3. **연구·업무로 자료가 수백 개다:** AI 프로부터 노트북당 300개를 넣을 수 있습니다.
 4. **회사 기밀 자료를 다룬다:** 요금제보다 계정 종류가 중요합니다. 회사 Workspace 계정 사용을 먼저 확인하세요.

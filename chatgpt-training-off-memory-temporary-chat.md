@@ -9,8 +9,10 @@ image: /images/chatgpt-training-off-memory-temporary-chat-thumb-p.webp
 keyword: "ChatGPT 학습 끄기"
 related: "ChatGPT 데이터 제어, ChatGPT 메모리 끄기, ChatGPT 임시 채팅, 챗GPT 개인정보, 모델 개선 끄기"
 intent: "문제 해결형"
+type: "정리"
+basis: "OpenAI 고객센터 자료"
 ---
-ChatGPT 무료·Plus·Pro 개인 계정은 **대화가 모델 학습에 쓰이는 설정이 기본으로 켜져 있고**, 설정의 데이터 제어(Data controls)에서 "모두를 위한 모델 개선(Improve the model for everyone)"을 끄면 대화 기록은 그대로 둔 채 학습만 끌 수 있습니다. OpenAI 고객센터의 데이터 제어 안내 기준입니다.
+ChatGPT 무료·Plus·Pro 개인 계정은 ==대화가 모델 학습에 쓰이는 설정이 기본으로 켜져 있고==, 설정의 데이터 제어(Data controls)에서 "모두를 위한 모델 개선(Improve the model for everyone)"을 끄면 대화 기록은 그대로 둔 채 학습만 끌 수 있습니다. OpenAI 고객센터의 데이터 제어 안내 기준입니다.
 
 ## 학습 끄기, 메모리 끄기, 임시 채팅은 다릅니다
 
@@ -39,7 +41,7 @@ OpenAI 고객센터에 따르면 순서는 다음과 같습니다.
 
 음성 모드는 학습 공유 설정이 따로 있다고 고객센터는 설명합니다. 음성으로 자주 쓴다면 음성 쪽 설정도 확인해야 합니다.
 
-ChatGPT Business, Enterprise, Edu 같은 회사·학교 워크스페이스는 기본적으로 내용이 학습에 쓰이지 않는다고 OpenAI는 밝힙니다. 이 글에서 권하는 판단 기준은 **회사 자료를 다룬다면 개인 계정의 설정을 바꾸기보다 회사 계정을 쓰는 것**입니다. 다른 AI 서비스도 비슷한 구조라, 예를 들어 [NotebookLM 무료 한도](/p/gemini-notebook-notebooklm-limits/) 글에서 다룬 것처럼 회사 계정과 개인 계정의 데이터 처리가 다릅니다.
+ChatGPT Business, Enterprise, Edu 같은 회사·학교 워크스페이스는 기본적으로 내용이 학습에 쓰이지 않는다고 OpenAI는 밝힙니다. 이 글에서 권하는 판단 기준은 ==회사 자료를 다룬다면 개인 계정의 설정을 바꾸기보다 회사 계정을 쓰는 것==입니다. 다른 AI 서비스도 비슷한 구조라, 예를 들어 [NotebookLM 무료 한도](/p/gemini-notebook-notebooklm-limits/) 글에서 다룬 것처럼 회사 계정과 개인 계정의 데이터 처리가 다릅니다.
 
 ![노트북으로 작업하는 손](/images/chatgpt-training-off-memory-temporary-chat-02-laptop.webp)
 
