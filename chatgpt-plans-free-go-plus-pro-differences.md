@@ -20,6 +20,8 @@ basis: "OpenAI·OpenAI 도움말 센터 자료"
 | Plus | 고급 추론 모델, 프로젝트·예약 작업 | 업무에 매일 사용 |
 | Pro | 최대 사용량, 상시 에이전트 | 하루 종일 많이 사용 |
 
+![AI 챗봇 일러스트](/images/chatgpt-plans-free-go-plus-pro-differences-p1-chatbot.webp)
+
 ## Free: 무엇까지 무료인가
 
 공식 페이지에 적힌 Free 요금제 기능입니다.
@@ -54,6 +56,8 @@ Pro는 Plus의 모든 기능에 더해 **사용량 단계 3가지 중 선택**, 
 - **업무에 매일 쓰고 긴 분석이나 코딩을 한다:** Plus가 맞습니다. 고급 추론 모델과 딥 리서치 한도가 넉넉합니다.
 - **하루 종일 AI로 일하거나 API 크레딧까지 필요하다:** Pro를 고려하세요.
 
+![노트북으로 타이핑하는 손](/images/chatgpt-plans-free-go-plus-pro-differences-p2-laptop.webp)
+
 ## 가격은 얼마인가요
 
 OpenAI 도움말 센터에는 **Plus가 월 20달러**(매월 결제)로 적혀 있습니다. Go는 "저렴한 구독 요금제"로 소개되며, 정확한 금액은 요금제 페이지에서 지역별로 보여 줍니다. 그래서 이 글에는 Go와 Pro 금액을 따로 적지 않았습니다.
@@ -82,6 +86,8 @@ OpenAI 도움말 센터에는 **Plus가 월 20달러**(매월 결제)로 적혀 
 - 해지하면 다음 결제부터 멈추며, **이미 낸 요금은 자동 환불되지 않습니다.**
 - 계정을 삭제할 필요는 없습니다.
 
+![스마트폰을 든 손](/images/chatgpt-plans-free-go-plus-pro-differences-p3-smartphone.webp)
+
 ## 자주 묻는 질문
 
 **무료로도 챗GPT를 계속 쓸 수 있나요?**
@@ -106,5 +112,6 @@ App Store나 Google Play로 결제했다면 그 스토어의 구독 관리에서
 - [What is ChatGPT Plus?](https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus) — OpenAI 도움말 센터, 확인일 2026-11-26
 - [What is ChatGPT Go?](https://help.openai.com/en/articles/11989085-what-is-chatgpt-go) — OpenAI 도움말 센터, 확인일 2026-11-26
 - [Canceling your ChatGPT subscription](https://help.openai.com/en/articles/7232927-how-do-i-cancel-my-chatgpt-plus-subscription) — OpenAI 도움말 센터, 확인일 2026-11-26
+- 사진 일부: Pixabay (무료 이용 허가 이미지)
 
 정보 기준일: 2026-11-26. 이 글은 위 공식 페이지를 바탕으로 정리했습니다. 요금제 구성과 기능은 자주 바뀌니 가입 전에 공식 페이지를 다시 확인해 주세요.

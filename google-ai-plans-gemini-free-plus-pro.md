@@ -29,6 +29,8 @@ basis: "Google·Google One·구글코리아 블로그 자료"
 
 AI 프로의 원화 요금은 이번에 확인한 공식 페이지 본문에서 숫자로 확인되지 않아 표에 적지 않았습니다. 가입 버튼을 누르면 내 계정 기준 요금이 표시됩니다.
 
+![클라우드 이미지](/images/google-ai-plans-gemini-free-plus-pro-p1-cloud.webp)
+
 ## 무료 제미나이로 되는 것
 
 ![나무 탁자 위 노트북 화면에 구글 검색 첫 페이지가 열려 있고 옆에 스마트폰이 놓인 모습](/images/google-ai-plans-gemini-free-plus-pro-02-laptop.webp)

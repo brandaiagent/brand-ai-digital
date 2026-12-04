@@ -29,6 +29,8 @@ AI 에이전트는 사용자의 지시를 받아 웹페이지를 탐색하고 �
 <figcaption>한눈에 보기</figcaption>
 </figure>
 
+![사이버 보안 이미지](/images/prompt-injection-corporate-security-reasons-p1-cyber.webp)
+
 ## 제약·바이오 및 주요 산업의 AI 보안 대책과 실제 구축 사례
 
 제약·바이오 등 민감한 데이터를 다루는 산업군에서는 AI 도입 시 보안성과 데이터 통제권을 최우선으로 고려합니다. 아이티센클로잇 등의 기업은 '에이전트고' 같은 솔루션을 통해 민감정보 마스킹, 프롬프트 인젝션 차단, 사용자별 권한 관리, 감사 로그 등의 기능을 제공하며 산업 AX 공략을 가속하고 있습니다. 전자신문과 디지털투데이 등 2026년 11월 20일 보도에 따르면, 해당 솔루션은 최근 소프트웨어 품질인증인 GS인증 1등급을 획득하며 보안 및 관리 기능을 인정받았습니다.
@@ -50,6 +52,8 @@ AI 에이전트는 사용자의 지시를 받아 웹페이지를 탐색하고 �
 <img src="/images/prompt-injection-corporate-security-reasons-04-security-metric-card.webp" alt="프롬프트 인젝션 공격이 기업 보안에 치명적인 이유 인증현황 GS인증 1등급" width="1200" height="800">
 <figcaption>인증현황: GS인증 1등급</figcaption>
 </figure>
+
+![해킹 위협 이미지](/images/prompt-injection-corporate-security-reasons-p2-hacker.webp)
 
 ## 자주 묻는 질문
 
@@ -73,5 +77,6 @@ AI 에이전트는 사용자의 지시를 받아 웹페이지를 탐색하고 �
 - [아이티센클로잇, '에이전트고'로 제약·바이오 산업 AX 지원 확대](https://www.itdaily.kr/news/articleView.html?idxno=243087) — itdaily.kr, 2026-11-20 보도
 - [아이티센클로잇, '에이전트고' 기반 제약·바이오 AX 사업 확대](https://www.datanet.co.kr/news/articleView.html?idxno=300353) — datanet.co.kr, 2026-11-20 보도
 - [AI 모닝브리핑 AI 비서에 은행 비번 맡겼다 털려도…‘내 책임’](http://coinreaders.com/271838) — coinreaders.com, 2026-11-20 보도
+- 사진 일부: Pixabay (무료 이용 허가 이미지)
 
 2026년 11월 20일 기준으로 정리했습니다. 일정이나 금액처럼 바뀔 수 있는 내용은 위 참고 자료에서 한 번 더 확인해 주세요.

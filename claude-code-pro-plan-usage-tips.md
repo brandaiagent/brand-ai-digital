@@ -24,6 +24,8 @@ basis: "Claude Help Center 자료"
 
 구독 계정이 안 보이면 `/logout` → `claude update` → 터미널 재시작 → `claude` 실행 순서로 다시 고릅니다.
 
+![코드가 띄워진 화면](/images/claude-code-pro-plan-usage-tips-p1-programming.webp)
+
 ## 가장 흔한 요금 함정: API 키 환경 변수
 
 도움말은 이 부분을 '중요'로 표시합니다. 컴퓨터에 **ANTHROPIC_API_KEY 환경 변수**가 설정돼 있으면, 클로드 코드는 구독 대신 그 API 키로 인증합니다. 그러면 구독에 포함된 사용량이 아니라 **API 사용료가 따로 청구**됩니다.
@@ -55,6 +57,8 @@ basis: "Claude Help Center 자료"
 5. **긴 작업은 `/compact`:** 대화를 짧은 요약으로 줄여 공간을 확보합니다. 클로드 코드도 한도에 가까워지면 자동으로 요약합니다.
 
 이 글에서 권하는 판단 기준은 두 가지입니다. 첫째, Pro에서 **5시간 한도에 하루 두 번 이상** 걸린다면 위 습관부터 점검하고, 그래도 부족할 때 Max를 검토합니다. 둘째, 새 작업을 시작할 때 "이 요청이 새 대화에서도 통할까?"를 기준으로 `/clear`와 `/compact`를 고릅니다. 요금제별 한도 차이는 [클로드 요금제 차이](/p/claude-plans-free-pro-max-ultra/), 다른 AI 구독은 [ChatGPT 요금제 차이](/p/chatgpt-plans-free-go-plus-pro-differences/)에서 볼 수 있습니다.
+
+![초록 코드가 비치는 키보드](/images/claude-code-pro-plan-usage-tips-p2-terminal.webp)
 
 ## 자주 묻는 질문
 
@@ -89,5 +93,6 @@ basis: "Claude Help Center 자료"
 - [Use Claude Code with your Pro, Max, or Ultra plan](https://support.claude.com/en/articles/11145838-using-claude-code-with-your-pro-or-max-plan) — Claude Help Center, 2026-10-30, 확인일 2026-12-02
 - [Models, usage, and limits in Claude Code](https://support.claude.com/en/articles/14552983-models-usage-and-limits-in-claude-code) — Claude Help Center, 2026-10-27, 확인일 2026-12-02
 - [How do usage and length limits work?](https://support.claude.com/en/articles/11647753-how-do-usage-and-length-limits-work) — Claude Help Center, 확인일 2026-12-02
+- 사진 일부: Pixabay (무료 이용 허가 이미지)
 
 정보 기준일: 2026-12-02. 모델 이름과 한도는 Anthropic 정책에 따라 바뀔 수 있습니다.

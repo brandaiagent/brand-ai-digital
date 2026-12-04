@@ -24,6 +24,8 @@ basis: "Google·Google One 자료"
 
 고등학생은 나이와 대학생 조건 때문에 대상이 아닙니다. 구글 요금제 페이지는 사용 가능 여부가 국가별로 다르다고 안내하고 있어, 신청 화면에서 학생 인증이 진행되는지로 최종 확인하면 됩니다.
 
+![노트북을 쓰는 학생](/images/gemini-student-free-ai-plus-p1-student.webp)
+
 ## 무료로 받는 혜택
 
 학생 요금제는 유료 요금제인 Google AI Plus와 같은 등급입니다. 일반 가입자는 월 7,500원을 내는 요금제이므로, 1년이면 정가 기준 **90,000원어치**입니다.
@@ -42,11 +44,15 @@ basis: "Google·Google One 자료"
 2. **1년 뒤 자동 결제됩니다.** 미리 취소하지 않으면 무료 기간이 끝난 뒤 Google AI Plus 요금 월 7,500원이 청구됩니다. 가입한 날 휴대폰 캘린더에 "11개월 뒤 해지 여부 확인" 알림을 넣어 두세요. 언제든지 취소할 수 있다고 안내돼 있습니다.
 3. **마감은 2026년 12월 31일입니다.** 구글 페이지에 "2026년 12월 31일까지 사용하세요"라고 적혀 있으므로, 그 전에 신청과 학생 인증을 끝내야 합니다.
 
+![도서관 서가](/images/gemini-student-free-ai-plus-p2-university.webp)
+
 ## 더 많이 쓰는 학생이라면
 
 같은 페이지에는 학생이 **AI Pro와 YouTube Premium을 함께 쓰는 요금제를 최대 70% 할인**된 가격으로 이용할 수 있다는 안내도 있습니다. 일반 요금 기준 Google AI Pro는 월 29,000원, 저장공간 5TB, 무료 버전 대비 4배 사용량입니다. 영상 생성이나 긴 자료 분석을 많이 하는 학생이 아니라면 무료인 AI Plus 학생 요금제로 먼저 써 보고 판단해도 늦지 않습니다.
 
 요금제 전체 비교는 [제미나이 무료·유료 차이, 구글 AI 요금제 비교](/p/google-ai-plans-gemini-free-plus-pro/)에, 챗GPT와 견줘 보고 싶다면 [챗GPT 무료·Go·Plus·Pro 차이](/p/chatgpt-plans-free-go-plus-pro-differences/)에 정리했습니다.
+
+![클라우드 저장공간 이미지](/images/gemini-student-free-ai-plus-p3-cloud.webp)
 
 ## 자주 묻는 질문
 

@@ -42,6 +42,8 @@ Perplexity 도움말 '어떤 요금제가 맞을까(Which Perplexity Subscriptio
 
 반대로 '최고(Best)' 모드는 질문 유형에 맞는 모델을 자동으로 고르는 기본 모드로, 할당량 제한 없이 쓸 수 있다고 도움말은 설명합니다. 가볍게 묻고 답을 받는 용도라면 무료로도 충분하다는 뜻입니다.
 
+![노트북으로 자료를 찾는 모습](/images/perplexity-free-vs-pro-limits-p2-research.webp)
+
 ## 학생이라면 Education Pro
 
 학생과 교사는 할인된 Education Pro를 고를 수 있습니다. 도움말 'Education Pro란?'에 따르면 가격은 ==월 10달러==이고, 연간 결제를 고르면 월 환산액이 더 낮아집니다.
@@ -90,5 +92,6 @@ Perplexity 도움말 '어떤 요금제가 맞을까(Which Perplexity Subscriptio
 - [What is Perplexity Pro?](https://www.perplexity.ai/help-center/en/articles/10352901-what-is-perplexity-pro) — Perplexity Help Center, 2026-11-19 수정, 확인일 2026-11-29
 - [What is Education Pro?](https://www.perplexity.ai/help-center/en/articles/12590157-what-is-education-pro) — Perplexity Help Center, 2026-11-18 수정, 확인일 2026-11-29
 - [Billing FAQ for Pro Plan Subscribers](https://www.perplexity.ai/help-center/en/articles/10353002-billing-faq-for-pro-plan-subscribers) — Perplexity Help Center, 확인일 2026-11-29
+- 사진 일부: Pixabay (무료 이용 허가 이미지)
 
 정보 기준일: 2026-11-29. 한도와 가격은 Perplexity 정책에 따라 바뀔 수 있습니다.

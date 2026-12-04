@@ -32,6 +32,8 @@ OpenAI 도움말에 따르면 설정에서 직접 내보내기는 ==ChatGPT Free
 
 회사에서 쓰는 ==ChatGPT Business, Enterprise, ChatGPT for Healthcare== 워크스페이스는 스스로 내보내기가 지원되지 않습니다. 이 경우 워크스페이스 관리자에게 데이터 요청을 해야 합니다. 개인 계정을 회사·학교 워크스페이스로 옮기거나 합칠 계획이라면, 옮기기 전에 내보내기를 받아 내용까지 확인해 두라는 것이 OpenAI의 안내입니다. 개인 워크스페이스가 없어진 뒤에는 예전 링크를 열거나 새로 요청하지 못할 수 있기 때문입니다.
 
+![클라우드로 파일을 옮기는 이미지](/images/chatgpt-export-chat-history-p1-laptop.webp)
+
 ## 받은 ZIP 파일 여는 법
 
 내보내기가 준비되면 메일이나 문자로 '데이터 내보내기 다운로드' 링크가 옵니다. 설정에서 요청한 경우 **요청한 계정에 로그인한 상태로** 받아야 합니다.
@@ -65,6 +67,8 @@ OpenAI 설명에 따르면 이 보기 화면은 파일을 브라우저 안에서
 
 이 글에서 권하는 기준은 두 가지입니다. 대화를 지우거나 계정을 정리하기 **전에** 내보내기를 먼저 받고, 받은 날 바로 `index.html`로 원하는 대화가 들어 있는지 확인하는 것입니다. 대화가 학습에 쓰이지 않게 하는 설정은 [ChatGPT 학습 끄기와 임시 채팅](/p/chatgpt-training-off-memory-temporary-chat/)에서 이어서 볼 수 있습니다.
 
+![쌓여 있는 서류](/images/chatgpt-export-chat-history-p2-zip.webp)
+
 ## 자주 묻는 질문
 
 **ChatGPT 내보내기를 하면 대화가 지워지나요?**
@@ -97,5 +101,6 @@ ChatGPT Business, Enterprise 워크스페이스는 설정에서 직접 내보내
 
 - [Exporting your ChatGPT history and data](https://help.openai.com/en/articles/7260999-how-do-i-export-my-chatgpt-history-and-data) — OpenAI Help Center, 확인일 2026-11-29
 - [Transfer exported conversations between ChatGPT accounts](https://help.openai.com/en/articles/9106926) — OpenAI Help Center, 확인일 2026-11-29
+- 사진 일부: Pixabay (무료 이용 허가 이미지)
 
 정보 기준일: 2026-11-29. 메뉴 이름과 지원 요금제는 OpenAI 업데이트에 따라 바뀔 수 있습니다.

@@ -38,6 +38,8 @@ Pro는 연간 결제를 고르면 할인된 가격으로 1년에 한 번 결제�
 
 보낼 수 있는 메시지 수는 고정돼 있지 않습니다. 메시지 길이, 첨부 파일 크기, 대화 길이, 쓰는 모델과 기능에 따라 달라진다고 도움말은 설명합니다. 또 claude.ai, Claude Code, 데스크톱 앱 사용량이 ==모두 같은 한도==에서 빠져나갑니다.
 
+![책상 위 노트북](/images/claude-plans-free-pro-max-ultra-p1-laptop.webp)
+
 ## Pro, Max, Ultra는 누구에게 맞나
 
 **Pro**는 무료보다 많이 쓰고 혼잡한 시간에 우선 접속이 필요한 사람에게 맞습니다. 새 기능을 먼저 써 볼 수 있지만, Claude API 사용료는 포함되지 않아 API를 쓰려면 콘솔에서 따로 결제해야 합니다.
@@ -47,6 +49,8 @@ Pro는 연간 결제를 고르면 할인된 가격으로 1년에 한 번 결제�
 **Ultra**는 예전 'Max 20x'가 이름을 바꾼 요금제입니다. 기존 Max 20x 구독자는 가격 변화 없이 자동으로 옮겨졌습니다. 주간 사용량이 Pro의 10배이고, 인증된 계정은 5시간 한도 없이 주간 한도 안에서 자유롭게 씁니다.
 
 이 글에서 권하는 판단 기준은 두 가지입니다. 첫째, Pro를 쓰면서 **5시간 한도에 일주일에 서너 번 이상** 걸린다면 Max를 검토할 만합니다. 가끔 걸리는 정도라면 Pro에서 사용량 크레딧을 켜 두고 넘기는 방법도 있습니다. 둘째, 주간 한도보다 **5시간 한도 때문에 작업이 자주 끊긴다면** Ultra의 5시간 한도 없음이 가장 큰 차이입니다. 다른 AI 구독과 비교하려면 [ChatGPT 요금제 차이](/p/chatgpt-plans-free-go-plus-pro-differences/), [퍼플렉시티 무료 프로 차이](/p/perplexity-free-vs-pro-limits/)를 함께 보면 좋습니다. 클로드 코드를 구독으로 쓰는 법은 [클로드 코드 사용량 아끼는 5가지](/p/claude-code-pro-plan-usage-tips/)에 정리했습니다.
+
+![모래시계](/images/claude-plans-free-pro-max-ultra-p2-hourglass.webp)
 
 ## 자주 묻는 질문
 
@@ -82,5 +86,6 @@ Pro 구독자는 사용량 크레딧을 켜서 요금제 한도를 넘어 계속
 - [What is the Max plan?](https://support.claude.com/en/articles/11049741-what-is-the-max-plan) — Claude Help Center, 확인일 2026-11-30
 - [What is the Ultra plan?](https://support.claude.com/en/articles/17728952-what-is-the-ultra-plan) — Claude Help Center, 확인일 2026-11-30
 - [How do usage and length limits work?](https://support.claude.com/en/articles/11647753-how-do-usage-and-length-limits-work) — Claude Help Center, 확인일 2026-11-30
+- 사진 일부: Pixabay (무료 이용 허가 이미지)
 
 정보 기준일: 2026-11-30. 가격과 한도는 Anthropic 정책에 따라 바뀔 수 있습니다.
