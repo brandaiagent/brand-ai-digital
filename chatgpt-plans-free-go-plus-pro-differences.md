@@ -1,7 +1,7 @@
 ---
 title: "챗GPT 무료·Go·Plus·Pro 차이, 내게 맞는 요금제 고르는 기준"
 date: 2026-11-26T21:18:41
-updated: 2026-11-27T01:20:00
+updated: 2026-12-05T09:50:00
 category: "AI"
 description: "챗GPT 개인 요금제 Free·Go·Plus·Pro에서 각각 무엇이 되는지 OpenAI 공식 요금제 페이지 기준으로 정리했습니다. 무료로 충분한 경우와 유료가 필요한 경우를 나눠 봅니다."
 affiliate: false
@@ -87,6 +87,8 @@ OpenAI 도움말 센터에는 **Plus가 월 20달러**(매월 결제)로 적혀 
 - 계정을 삭제할 필요는 없습니다.
 
 ![스마트폰을 든 손](/images/chatgpt-plans-free-go-plus-pro-differences-p3-smartphone.webp)
+
+음성 모드 변화는 [챗GPT 고급 음성 12월 11일 종료](/p/chatgpt-advanced-standard-voice-end/)에서 확인하세요.
 
 ## 자주 묻는 질문
 
