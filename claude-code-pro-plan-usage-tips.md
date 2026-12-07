@@ -1,7 +1,7 @@
 ---
 title: "클로드 코드 Pro 요금제로 쓰는 법과 사용량 아끼는 5가지"
 date: 2026-12-02T20:55:00
-updated: 2026-12-02T20:55:00
+updated: 2026-12-07T21:40:00
 category: "AI"
 description: "클로드 코드(Claude Code)는 Pro·Max·Ultra 구독으로 쓸 수 있고, 사용량은 claude.ai와 같은 한도를 나눠 씁니다. 연결 방법, API 키가 있으면 요금이 따로 나가는 함정, 모델별 선택 기준표, 한도를 늦추는 습관 5가지를 Anthropic 공식 도움말 기준으로 정리했습니다."
 affiliate: false
@@ -58,6 +58,49 @@ basis: "Claude Help Center 자료"
 
 이 글에서 권하는 판단 기준은 두 가지입니다. 첫째, Pro에서 **5시간 한도에 하루 두 번 이상** 걸린다면 위 습관부터 점검하고, 그래도 부족할 때 Max를 검토합니다. 둘째, 새 작업을 시작할 때 "이 요청이 새 대화에서도 통할까?"를 기준으로 `/clear`와 `/compact`를 고릅니다. 요금제별 한도 차이는 [클로드 요금제 차이](/p/claude-plans-free-pro-max-ultra/), 다른 AI 구독은 [ChatGPT 요금제 차이](/p/chatgpt-plans-free-go-plus-pro-differences/)에서 볼 수 있습니다.
 
+## 한 번 물을 때마다 실제로 보내지는 것
+
+같은 도움말은 클로드 코드가 **매 턴마다 세 가지를 모델에 보낸다**고 설명합니다. 사용량이 어디서 새는지 알려면 이 구조부터 보면 됩니다.
+
+| 보내지는 것 | 내용 | 커지는 속도 | 줄이는 방법 |
+| --- | --- | --- | --- |
+| 지금까지의 대화 | 이 세션의 이전 메시지 전부 | 가장 빠름 | 작업이 바뀌면 `/clear`, 길어지면 `/compact` |
+| 프로젝트 맥락 | CLAUDE.md, 클로드가 읽은 파일 | 중간 | CLAUDE.md를 짧게, 파일은 경로로 |
+| 새 질문 | 방금 입력한 요청 | 느림 | 로그는 필요한 20~30줄만 |
+
+예를 들어 파일 스무 개를 읽고 수정안 열다섯 개를 만든 긴 디버깅 세션이라면, 그다음 메시지마다 그 내용 전부를 다시 싣고 갑니다. 도움말은 비용과 맥락 한도 문제가 **바로 여기서 시작된다**고 봅니다.
+
+### 파일 경로 앞 @의 함정
+
+경로로 가리키는 것이 좋다고 해서 `@src/auth.ts`처럼 **@를 붙이면 오히려 파일 전체와 그 CLAUDE.md 묶음이 통째로 들어간다**고 도움말은 주의합니다. 사용량을 아끼려면 @ 없이 "src/auth.ts의 validateToken 함수를 봐 줘"처럼 쓰는 편이 낫습니다. 잠금 파일, 빌드 로그, 데이터 덤프처럼 큰 내용은 붙여 넣지 말고 파일로 저장한 뒤 경로를 알려 줍니다.
+
+### CLAUDE.md 관리 기준
+
+| 기준 | 도움말 설명 |
+| --- | --- |
+| 언제 추가하나 | 같은 내용을 **두 번째로** 고쳐 줘야 했을 때만 |
+| 얼마나 길게 | 대략 **200줄 이하** |
+| 꽉 찼다면 | 새 내용을 넣을 때 오래된 내용을 뺌 |
+| 점검 주기 | 몇 주에 한 번 전체를 읽고 맞지 않는 내용 삭제 |
+
+도움말은 프롬프트 캐싱 덕분에 첫 턴 이후 요금 부담은 줄 수 있지만, **맥락 공간은 매 메시지 차지한다**고 덧붙입니다. 오래된 메모는 클로드를 엉뚱한 방향으로 이끌어 없는 것보다 나쁘다는 설명도 있습니다.
+
+### 큰 수정 전에는 계획부터
+
+파일 두세 개 넘게 건드리는 작업이라면 Plan Mode로 바꾸거나 "바꾸기 전에 건드릴 파일과 할 일을 목록으로 먼저 보여 줘"라고 요청하라고 도움말은 권합니다. 계획은 수백 토큰이면 되지만, 잘못된 400줄 수정안을 되돌리고 다시 만들면 수천 토큰이 두 번 듭니다. `/model opusplan`을 쓰면 **계획 단계는 Opus, 실행은 Sonnet**으로 자동 전환되고, 모델을 바꿔도 대화는 지워지지 않습니다.
+
+## 꼭 알아 둘 명령어 5개
+
+| 명령어 | 하는 일 | 언제 쓰나 |
+| --- | --- | --- |
+| `/model` | 쓸 수 있는 모델 확인·변경 | 작업 난이도가 바뀔 때 |
+| `/clear` | 대화를 지우고 새로 시작(프로젝트 메모는 유지) | 다른 작업으로 넘어갈 때 |
+| `/compact` | 지금까지 대화를 요약해 공간 확보 | 긴 작업을 이어 갈 때 |
+| `/context` | 지금 맥락에 무엇이 실려 있는지 확인 | 사용량이 유난히 빨리 줄 때 |
+| `/cost` | 이 세션의 토큰·금액 사용량 표시 | API 키로 쓸 때 |
+
+맥락 창이 꽉 찬 것과 사용 한도에 걸린 것은 다른 문제입니다. 맥락 창이 차면 `/compact`나 `/clear`로 풀리지만, 사용 한도는 초기화 시간까지 기다리거나 더 가벼운 모델로 바꿔야 합니다.
+
 ![초록 코드가 비치는 키보드](/images/claude-code-pro-plan-usage-tips-p2-terminal.webp)
 
 ## 자주 묻는 질문
@@ -82,6 +125,14 @@ basis: "Claude Help Center 자료"
 
 /clear는 대화 기록을 지우고 새로 시작하고, /compact는 대화를 요약으로 줄여 이어 갑니다. 새 작업에는 /clear, 긴 작업을 이어갈 때는 /compact가 기본입니다.
 
+**파일 경로 앞에 @를 붙이면 아껴지나요?**
+
+아닙니다. 도움말은 @를 붙이면 파일 전체와 CLAUDE.md 묶음이 맥락에 통째로 들어간다고 설명합니다. 아끼려면 @ 없이 경로만 적습니다.
+
+**맥락 창이 찬 것과 한도에 걸린 것은 어떻게 다르나요?**
+
+맥락 창은 한 번에 볼 수 있는 글의 양이라 `/compact`나 `/clear`로 풀립니다. 사용 한도는 초기화 시간까지 기다리거나 모델을 바꿔야 합니다.
+
 ## 핵심 요약
 
 - 클로드 코드는 Pro, Max, Ultra 구독 계정으로 로그인하면 쓸 수 있고, 사용량은 claude.ai 채팅과 같은 한도를 나눠 씁니다.
@@ -91,8 +142,8 @@ basis: "Claude Help Center 자료"
 ## 참고한 자료
 
 - [Use Claude Code with your Pro, Max, or Ultra plan](https://support.claude.com/en/articles/11145838-using-claude-code-with-your-pro-or-max-plan) — Claude Help Center, 2026-10-30, 확인일 2026-12-02
-- [Models, usage, and limits in Claude Code](https://support.claude.com/en/articles/14552983-models-usage-and-limits-in-claude-code) — Claude Help Center, 2026-10-27, 확인일 2026-12-02
+- [Models, usage, and limits in Claude Code](https://support.claude.com/en/articles/14552983-models-usage-and-limits-in-claude-code) — Claude Help Center, 2026-10-27, 확인일 2026-12-07
 - [How do usage and length limits work?](https://support.claude.com/en/articles/11647753-how-do-usage-and-length-limits-work) — Claude Help Center, 확인일 2026-12-02
 - 사진 일부: Pixabay (무료 이용 허가 이미지)
 
-정보 기준일: 2026-12-02. 모델 이름과 한도는 Anthropic 정책에 따라 바뀔 수 있습니다.
+정보 기준일: 2026-12-07. 모델 이름과 한도는 Anthropic 정책에 따라 바뀔 수 있습니다.
