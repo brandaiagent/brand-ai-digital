@@ -1,7 +1,7 @@
 ---
 title: "NotebookLM 무료 한도, 요금제별 소스 개수 비교"
 date: 2026-11-27T09:00:00
-updated: 2026-11-27T09:00:00
+updated: 2026-12-10T03:05:00
 category: "AI"
 description: "NotebookLM(현 Gemini Notebook)은 무료로 노트북 100개, 노트북당 소스 50개까지 씁니다. 요금제별 한도와 워터마크, 데이터 처리 방식을 구글 고객센터 기준으로 정리했습니다."
 affiliate: false
@@ -10,9 +10,16 @@ keyword: "NotebookLM 무료 한도"
 related: "Gemini Notebook, NotebookLM 소스 개수, NotebookLM 요금제, 노트북LM 유료, 오디오 오버뷰"
 intent: "비교 분석형"
 type: "정리"
-basis: "Google NotebookLM 고객센터·Google 자료"
+basis: "Google NotebookLM 고객센터 '요금제 알아보기'·'사용량 한도 관리하기'·'직장 또는 학교 계정' 문서(2026-12-10 확인), Gemini 구독 페이지"
 ---
 Gemini Notebook(이전 이름 NotebookLM)은 ==무료로 노트북 100개, 노트북당 소스 50개==까지 쓸 수 있습니다. 구글 AI 요금제에 가입하면 한도가 늘어나 AI 플러스는 노트북 200개·소스 100개, AI 프로는 노트북 500개·소스 300개가 됩니다. 구글 NotebookLM 고객센터의 요금제 안내 페이지 기준이며, 구글은 이 한도가 바뀔 수 있다고 밝히고 있습니다.
+
+## 30초 요약
+
+- 무료: 노트북 **100개**, 노트북당 소스 **50개**(메모 제외). Plus 200개·100개, Pro 500개·300개, Ultra 500개·500~600개입니다(2026-12-10 확인).
+- 채팅·생성 사용량은 컴퓨팅 기반 한도로, 주간 한도에 닿기 전까지 **5시간마다** 새로 채워집니다.
+- 사용량은 Plus가 무료의 **2배**, Pro가 **4배**, Ultra는 Pro의 5배 또는 20배입니다.
+- 한국 거주자는 유료여도 생성 이미지·동영상에 보이는 워터마크가 자동으로 붙습니다.
 
 ![Gemini Notebook 무료, Plus, Pro, Ultra 요금제별 노트북 수와 소스 수를 비교한 카드](/images/gemini-notebook-notebooklm-limits-01-limits.webp)
 
@@ -48,6 +55,21 @@ Gemini Notebook(이전 이름 NotebookLM)은 ==무료로 노트북 100개, 노�
 
 Gemini 구독 페이지에는 AI 프로의 Gemini Notebook이 AI 음성 개요(오디오 오버뷰)를 5배 더 많이 이용할 수 있다고 적혀 있습니다. 구글 AI 요금제 전체 가격은 [제미나이 무료·유료 차이](/p/google-ai-plans-gemini-free-plus-pro/)에서 정리했습니다.
 
+## 채팅·생성 사용량 한도 (5시간마다 새로고침)
+
+소스 개수와 별개로, 채팅과 오디오·동영상 오버뷰 같은 생성 기능에는 '컴퓨팅 기반 사용량 한도'가 걸립니다. 구글 고객센터 '사용량 한도 관리하기' 문서에 따르면 한도는 프롬프트 복잡도, 사용하는 모델과 기능, 채팅 길이에 따라 계산되고, **주간 한도에 도달하기 전까지 5시간마다 새로 채워집니다.**
+
+| 요금제 | 사용량 한도 |
+| --- | --- |
+| 미구독(무료) | 표준 한도 |
+| AI Plus | 표준 한도의 2배 |
+| AI Pro | 표준 한도의 4배 |
+| AI Ultra | 구독에 따라 AI Pro의 5배 또는 20배 |
+
+**계산 예시:** 무료 한도를 1로 보면 Plus는 2, Pro는 4, Ultra는 20(4×5) 또는 80(4×20)입니다. 정확한 횟수는 공개돼 있지 않아, 같은 작업도 긴 채팅이나 동영상 오버뷰처럼 무거운 기능일수록 한도가 빨리 줄어듭니다.
+
+남은 양은 채팅 하단에 "한도는 오후 3시에 초기화됩니다"처럼 표시되고, 스튜디오에서 만들 때는 막대로 예상 사용량이 보입니다. 한도를 넘었을 때 웹에서는 '나중에 생성'을 골라 몇 시간 뒤 알림으로 결과를 받을 수 있습니다.
+
 ## 할당량은 언제 다시 채워지나
 
 구글 고객센터에 따르면 일일 할당량은 24시간 뒤에, 월간 할당량은 30일 뒤에 재설정됩니다. 노트북을 다른 사람과 공유해도 공동작업자의 한도는 바뀌지 않습니다.
@@ -59,6 +81,10 @@ Gemini 구독 페이지에는 AI 프로의 Gemini Notebook이 AI 음성 개요(�
 구글 고객센터는 Gemini Notebook의 데이터가 보호되며, 사용자가 의견(좋아요·싫어요 등)을 제공하지 않는 한 학습에 쓰이지 않는다고 설명합니다. 의견을 보내면 그 상호작용의 질문, 업로드 내용, 답변 전체를 구글이 검토할 수 있습니다.
 
 회사나 학교 계정(Google Workspace, Workspace for Education)으로 쓰는 경우는 다릅니다. 이때는 업로드, 질문, 답변이 의견을 보내더라도 사람이 검토하지 않고 AI 모델 학습에도 쓰이지 않는다고 안내돼 있습니다. ==업무 자료를 넣을 때는 개인 계정보다 회사 계정으로 쓰는 편이 안전==하다는 것이 이 글의 판단입니다.
+
+## 워터마크는 두 종류
+
+고객센터 문서에 따르면 Gemini Notebook에서 Veo, Omni, 나노 바나나로 만든 결과물에는 모두 **보이지 않는 SynthID 워터마크**가 들어갑니다. 여기에 생성 이미지·동영상에는 **눈에 보이는 워터마크**가 추가되는데, AI Pro·Ultra 대상 사용자는 프로필 사진 아래 메뉴의 '워터마크 표시' 전환 버튼으로 끌 수 있습니다. 다만 대한민국·베트남·인도 거주자는 이 버튼과 관계없이 보이는 워터마크가 자동으로 적용됩니다. 나노 바나나 무료 한도는 [나노바나나 무료 몇 장?](/p/nano-banana-free-limit-gemini/)에 정리했습니다.
 
 ## 상황별로 고르는 기준
 
@@ -89,6 +115,14 @@ Gemini 구독 페이지에는 AI 프로의 Gemini Notebook이 AI 음성 개요(�
 
 의견을 보내지 않으면 학습에 쓰이지 않는다고 구글은 설명합니다. 회사·학교 Workspace 계정은 의견을 보내도 학습과 사람 검토에 쓰이지 않습니다.
 
+**한도에 걸리면 얼마나 기다려야 하나요?**
+
+주간 한도에 닿기 전이라면 5시간마다 사용량이 새로 채워집니다. 채팅 하단에 초기화 시각이 표시되니 확인하고, 급하면 웹에서 '나중에 생성'을 쓰면 됩니다.
+
+**회사 계정은 따로 결제해야 하나요?**
+
+구글 고객센터에 따르면 Business Starter·Standard·Plus, Enterprise, Education Fundamentals 등 다수 Workspace 버전에서 Gemini Notebook은 핵심 서비스로 들어 있습니다. 더 높은 한도는 조직 관리자가 라이선스를 올려야 합니다.
+
 **노트북을 공유하면 상대방 한도도 늘어나나요?**
 
 아닙니다. 노트북을 공유해도 공동작업자의 한도는 바뀌지 않습니다.
@@ -97,12 +131,15 @@ Gemini 구독 페이지에는 AI 프로의 Gemini Notebook이 AI 음성 개요(�
 
 - 구글 NotebookLM 고객센터에 따르면 Gemini Notebook 무료 사용자는 노트북 100개, 노트북당 소스 50개(메모 제외)까지 쓸 수 있습니다.
 - Gemini Notebook 노트북당 소스 한도는 Google AI Plus 100개, Google AI Pro 300개, Google AI Ultra 500~600개로 요금제에 따라 늘어납니다.
+- 채팅·생성 한도는 5시간마다 새로 채워지며 Plus 2배, Pro 4배, Ultra는 Pro의 5배 또는 20배입니다.
 - 구글 고객센터는 대한민국 거주자의 경우 Gemini Notebook 결과물에 눈에 보이는 워터마크가 자동으로 적용된다고 안내합니다.
 
 ## 참고한 자료
 
-- [Gemini Notebook 요금제 알아보기](https://support.google.com/notebooklm/answer/16213268?hl=ko) — Google NotebookLM 고객센터, 확인일 2026-11-27
+- [Gemini Notebook 요금제 알아보기](https://support.google.com/notebooklm/answer/16213268?hl=ko) — Google NotebookLM 고객센터, 확인일 2026-12-10
+- [Gemini Notebook 사용량 한도 관리하기](https://support.google.com/notebooklm/answer/17670842?hl=ko) — Google NotebookLM 고객센터, 확인일 2026-12-10
+- [직장 또는 학교 Google 계정으로 Gemini Notebook 사용하기](https://support.google.com/notebooklm/answer/16337734?hl=ko) — Google NotebookLM 고객센터, 확인일 2026-12-10
 - [Gemini 구독 요금제](https://gemini.google/kr/subscriptions/) — Google, 확인일 2026-11-27
 - 사진 일부: Pixabay (무료 이용 허가 이미지)
 
-정보 기준일: 2026-11-27. 구글은 사용량 한도가 바뀔 수 있다고 밝히고 있으니 가입 전에 고객센터 페이지를 다시 확인하세요.
+정보 기준일: 2026-12-10. 구글은 사용량 한도가 바뀔 수 있다고 밝히고 있으니 가입 전에 고객센터 페이지를 다시 확인하세요.
