@@ -1,7 +1,7 @@
 ---
 title: "챗GPT 고급 음성 종료, 12월 11일부터 라이브 음성으로 바뀐다"
 date: 2026-12-05T09:50:00
-updated: 2026-12-05T09:50:00
+updated: 2026-12-10T02:25:00
 category: "AI"
 description: "오픈AI가 챗GPT의 고급(Advanced) 음성과 표준(Standard) 음성을 2026년 12월 11일 종료하고 GPT-Live 기반 라이브 음성으로 바꿉니다. 바뀌는 점, 그대로인 기능, 미리 해 둘 일을 정리했습니다."
 affiliate: false
@@ -10,9 +10,16 @@ keyword: "챗GPT 고급 음성 종료"
 related: "챗GPT 음성 모드, GPT-Live, 챗GPT 라이브 음성, 챗GPT 표준 음성, 챗GPT 소리내어 읽기"
 intent: "문제 해결형"
 type: "정리"
-basis: "오픈AI 고객센터 'Retiring Advanced and Standard Voice in ChatGPT'·챗GPT 릴리스 노트(2026-11-10)·Interesting Engineering 2026-11-10 보도"
+basis: "오픈AI 고객센터 'Retiring Advanced and Standard Voice in ChatGPT'·'Custom GPT retirement and migration FAQ'·ChatGPT 요금제 비교표(2026-12-10 확인)·챗GPT 릴리스 노트(2026-11-10)·Interesting Engineering 2026-11-10 보도"
 ---
 ==오픈AI는 챗GPT의 고급(Advanced) 음성과 표준(Standard) 음성을 2026년 12월 11일 종료하고, 이 두 가지를 쓰던 사람을 GPT-Live 기반의 '라이브(Live) 음성'으로 자동 전환합니다.== 지난 대화 기록은 그대로 남고, 글로 된 답을 읽어 주는 '소리 내어 읽기(Read Aloud)'도 계속 쓸 수 있습니다.
+
+## 30초 요약
+
+- **2026년 12월 11일**부터 설정 > 음성에서 고급·표준 음성을 고를 수 없고 라이브 음성(GPT-Live)으로 기본 전환됩니다.
+- 지난 음성 대화 기록과 소리 내어 읽기는 그대로, 라이브 영상·화면 공유는 당분간 고급 음성으로 작동합니다.
+- 같은 날 **맞춤형 GPT도 종료**돼 맞춤형 GPT 음성 대화가 끝납니다. 만든 GPT는 '플러그인'으로 옮길 수 있습니다.
+- 요금제별 음성 한도는 Free '제공', Go·Plus '확대', Pro '무제한(남용 방지 기준)'입니다(2026-12-10 확인).
 
 ![스탠드에 놓인 마이크](/images/chatgpt-advanced-standard-voice-end-p1-mic.webp)
 
@@ -56,6 +63,31 @@ basis: "오픈AI 고객센터 'Retiring Advanced and Standard Voice in ChatGPT'�
 
 한 가지 예외는 맞춤형 GPT입니다. 오픈AI 문서에 따르면 맞춤형 GPT의 음성 대화는 고급 음성을 쓰다가 맞춤형 GPT 자체가 종료되는 12월 11일에 함께 끝납니다.
 
+## 같은 날 끝나는 맞춤형 GPT, 옮기는 방법
+
+오픈AI 'Custom GPT retirement and migration FAQ'에 따르면 맞춤형 GPT는 모든 요금제에서 **2026년 12월 11일** 종료됩니다(FedRAMP·승인받은 일부 Enterprise 워크스페이스만 2027년 2월 28일). 종료 뒤에는 GPT와 GPT 페이지에 들어갈 수 없지만, 기존 대화 기록은 남습니다.
+
+| 옮겨지는 것 | 플러그인에서 바뀌는 모습 |
+| --- | --- |
+| GPT 지시문 | 플러그인 안의 '스킬' |
+| 지식(Knowledge) 파일 | 플러그인 참고 파일로 복사 |
+| 연결된 앱 | 플러그인의 앱으로 추가 |
+| 맞춤 액션(custom actions) | **옮겨지지 않음**, 따로 다시 연결 필요 |
+| 선택한 모델 | 옮겨지지 않음 |
+
+직접 만든 GPT라면 '내 GPT(My GPTs)'에서 'Migrate to plugin'을 누르면 됩니다. 마지막으로 **게시한 버전**만 옮겨지고 임시 저장본은 빠지니, 필요한 수정은 먼저 게시하세요. 옮긴 뒤 원본 GPT는 종료일까지 읽기 전용이 됩니다. 글쓰기·조사처럼 지시문과 파일만 쓰던 GPT라면 '새 프로젝트'를 만들어 지시문과 파일을 넣는 방법도 안내돼 있습니다.
+
+## 요금제별 음성 기능 (2026-12-10 확인)
+
+| 요금제 | 음성 대화 | 영상과 함께 음성 |
+| --- | --- | --- |
+| Free | 제공 | X |
+| Go | 확대 | O |
+| Plus | 확대 | O |
+| Pro | 무제한* | O |
+
+*남용 방지 기준 적용. OpenAI 요금제 페이지 비교표 기준이며, 구체적인 횟수는 공개돼 있지 않습니다.
+
 ## 내 사용 방식별로 할 일
 
 판단 기준은 '고급·표준 음성의 어떤 점에 기대고 있었는가'입니다. 아래는 오픈AI 문서 내용을 사용 상황에 맞춰 나눈 것입니다.
@@ -87,6 +119,14 @@ basis: "오픈AI 고객센터 'Retiring Advanced and Standard Voice in ChatGPT'�
 
 아닙니다. 오픈AI는 12월 11일 종료가 고급·표준 음성 대화에만 해당하고, 소리 내어 읽기는 계속 쓸 수 있다고 밝혔습니다.
 
+**맞춤형 GPT로 나눈 대화도 사라지나요?**
+
+아닙니다. 오픈AI FAQ에 따르면 맞춤형 GPT와 나눈 기존 대화는 종료 뒤에도 기록에서 볼 수 있습니다. 다만 GPT 자체와 GPT 페이지에는 더는 들어갈 수 없습니다.
+
+**남이 만든 GPT를 쓰고 있었다면 어떻게 하나요?**
+
+다른 사람이 만든 GPT는 내가 옮길 수 없습니다. 해당 GPT의 안내문과 제작자가 알려 주는 대체 플러그인을 확인하세요.
+
 **카메라를 켜고 대화하는 기능은 어떻게 되나요?**
 
 라이브 영상과 화면 공유는 GPT-Live가 지원할 때까지 고급 음성으로 계속 작동합니다. 전환 날짜는 아직 발표되지 않았습니다.
@@ -96,12 +136,15 @@ basis: "오픈AI 고객센터 'Retiring Advanced and Standard Voice in ChatGPT'�
 - 오픈AI는 챗GPT의 고급 음성과 표준 음성을 2026년 12월 11일 종료하고, 사용자를 GPT-Live 기반 라이브 음성으로 기본 전환합니다.
 - 고급·표준 음성으로 나눈 대화는 기록에 남고, 소리 내어 읽기 기능은 이번 종료와 관계없이 계속 쓸 수 있습니다.
 - 라이브 영상과 화면 공유는 GPT-Live가 지원할 때까지 고급 음성을 쓰고, 맞춤형 GPT의 음성 대화는 12월 11일 맞춤형 GPT 종료와 함께 끝납니다.
+- 직접 만든 맞춤형 GPT는 12월 11일 전에 '플러그인'으로 옮기고, 맞춤 액션은 따로 다시 연결해야 합니다.
 
 ## 참고한 자료
 
-- [Retiring Advanced and Standard Voice in ChatGPT](https://help.openai.com/en/articles/20001638) — 오픈AI 고객센터, 확인일 2026-12-05
+- [Retiring Advanced and Standard Voice in ChatGPT](https://help.openai.com/en/articles/20001638) — 오픈AI 고객센터, 확인일 2026-12-10
+- [Custom GPT retirement and migration FAQ](https://help.openai.com/en/articles/20001519-custom-gpt-retirement-and-migration-faq) — 오픈AI 고객센터, 확인일 2026-12-10
+- [ChatGPT Plans and Pricing](https://openai.com/chatgpt/pricing/) — openai.com 기능 비교표, 확인일 2026-12-10
 - [ChatGPT release notes](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) — 오픈AI, 2026-11-10 항목, 확인일 2026-12-05
 - [OpenAI pulls the plug on two major voice modes as GPT-Live takes over](https://interestingengineering.com/ai-robotics/chatgpt-drops-two-voice-modes-december-2026) — Interesting Engineering, 2026-11-10, 확인일 2026-12-05
 - 사진 일부: Pixabay (무료 이용 허가 이미지)
 
-정보 기준일: 2026년 12월 5일. 오픈AI가 일정이나 기능을 바꾸면 이 글을 고쳐 반영합니다.
+정보 기준일: 2026년 12월 10일. 오픈AI가 일정이나 기능을 바꾸면 이 글을 고쳐 반영합니다.
