@@ -1,18 +1,20 @@
 ---
 title: "퍼플렉시티 무료 프로 차이, 무료는 Pro 검색 하루 3번"
 date: 2026-11-29T21:00:00
-updated: 2026-11-29T21:00:00
+updated: 2026-12-09T14:10:00
 category: "AI"
-description: "퍼플렉시티 무료(Standard) 요금제는 기본 검색은 사실상 무제한이지만 Pro 검색은 하루 3번, 리서치는 한 달 1번입니다. Pro·Education Pro($10)·Max 차이와 프로모션 체험 자동 갱신 주의점을 공식 도움말 기준으로 정리했습니다."
+description: "퍼플렉시티 무료(Standard) 요금제는 기본 검색은 사실상 무제한이지만 Pro 검색은 하루 3번, 리서치는 한 달 1번입니다. 무료·Pro·Education Pro($10)·Max 4개 요금제 11개 항목 비교표와 한 달 사용량 계산, 체험 자동 갱신 주의점을 공식 도움말 기준으로 정리했습니다."
 affiliate: false
 image: /images/perplexity-free-vs-pro-limits-thumb-p.webp
 keyword: "퍼플렉시티 무료 프로 차이"
 related: "퍼플렉시티 프로, 퍼플렉시티 요금제, 퍼플렉시티 교육용 할인, 퍼플렉시티 Pro 검색 횟수, 퍼플렉시티 무료체험 해지"
 intent: "제품 비교형"
 type: "정리"
-basis: "Perplexity Help Center 자료"
+basis: "Perplexity Help Center 자료(2026-12-09 재확인)"
 ---
 퍼플렉시티 무료(Standard) 요금제는 ==기본 검색은 사실상 무제한==이지만, 여러 단계로 깊게 찾는 ==Pro 검색은 하루 3번, 리서치(Research)는 한 달 1번==입니다. Perplexity 공식 도움말의 요금제 비교표 기준이며, 유료인 Pro부터는 이 횟수가 '평균 사용량 기준 주간·월간 한도'로 크게 늘어납니다.
+
+> **30초 요약 (2026-12-09 갱신)** 무료는 Pro 검색 하루 3번·리서치 한 달 1번이고, 고급 모델·이미지 생성·파일 만들기·브라우저 에이전트(Comet Assistant)는 쓸 수 없습니다. Pro·Education Pro는 이 기능들을 '평균 사용' 기준 한도로, Max는 '고급 사용' 기준 한도로 씁니다. 학생·교사는 SheerID 인증 후 웹 결제로 월 10달러인 Education Pro를 고를 수 있습니다.
 
 ## 무료와 Pro, 비교표로 보면
 
@@ -30,6 +32,30 @@ Perplexity 도움말 '어떤 요금제가 맞을까(Which Perplexity Subscriptio
 무료에서도 검색 기록은 남고, 질문에 맞는 모델은 Perplexity가 고릅니다. 고급 모델을 직접 고르거나 이미지를 만들려면 유료 요금제가 필요합니다.
 
 ![퍼플렉시티 무료와 Pro의 검색 한도 차이를 정리한 카드](/images/perplexity-free-vs-pro-limits-01-compare.webp)
+
+## 4개 요금제 전체 비교 (2026-12-09 다시 확인)
+
+12월 9일 다시 연 같은 도움말에는 개인용 4개 요금제를 11개 항목으로 나눈 비교표가 있습니다. 그대로 옮기면 다음과 같습니다.
+
+| 항목 | 무료 | Pro | Education Pro | Max |
+| --- | --- | --- | --- | --- |
+| Pro 검색 | 하루 3번 | 주간 한도(평균 사용) | 주간 한도(평균 사용) | 주간 한도(고급 사용) |
+| 리서치 | 한 달 1번 | 월간 한도(평균 사용) | 월간 한도(평균 사용) | 월간 한도(고급 사용) |
+| 브라우저 에이전트(Comet Assistant) | 불가 | 월간 한도(평균 사용) | 월간 한도(평균 사용) | 월간 한도(고급 사용) |
+| 고급 AI 모델 | 불가 | 가능 | 가능 | 가능 |
+| 이미지 생성 | 불가 | 가능 | 가능 | 가능 |
+| 파일·앱 만들기 | 불가 | 월간 한도(평균 사용) | 월간 한도(평균 사용) | 월간 한도(고급 사용) |
+| 파일 업로드 | 제한적 | 주간 한도(평균 사용) | 주간 한도(평균 사용) | 주간 한도(고급 사용) |
+| 지원 | 기본 | 우선 | 우선 | 전담 |
+| 데이터 | 표준 | AI 학습 제외 선택 가능 | AI 학습 제외 선택 가능 | AI 학습 제외 선택 가능 |
+| 교육·비영리 할인 | 없음 | 없음 | 있음(자동 적용) | 없음 |
+| 좌석 관리 | 없음 | 없음 | 없음 | 없음 |
+
+눈여겨볼 점은 두 가지입니다. 첫째, 유료 요금제의 한도는 '몇 번'이 아니라 '평균 사용'·'고급 사용' 같은 표현으로만 적혀 있어 정확한 숫자가 공개돼 있지 않습니다. 둘째, 무료에서는 '내 질문이 AI 학습에 쓰이지 않게 하는 선택'이 표에 없고, 유료부터 '학습 제외 선택 가능'으로 적혀 있습니다. 개인정보가 걱정된다면 이 차이도 따져 볼 만합니다. 비슷한 설정은 [ChatGPT 학습 끄기·임시 채팅](/p/chatgpt-training-off-memory-temporary-chat/)에도 정리했습니다.
+
+**무료 한도를 한 달로 계산하면** Pro 검색은 하루 3번 × 30일 = 최대 90번, 리서치는 한 달 1번입니다. 매일 빠짐없이 3번씩 써야 90번이므로, 실제로는 이보다 적게 쓰는 사람이 대부분일 것입니다. 반대로 리서치는 한 달 1번이라, 긴 보고서형 조사를 주 1회 이상 한다면 무료로는 부족합니다.
+
+팀이나 회사라면 개인 요금제와 별도로 Enterprise Pro가 있습니다. 도움말 기준 좌석당 월 40달러 또는 연 400달러부터 시작합니다. 연간으로 내면 40 × 12 = 480달러보다 80달러(약 17%) 쌉니다. Enterprise는 데이터를 학습에 쓰지 않고, 관리자가 좌석과 결제를 관리합니다.
 
 ## Pro에서 달라지는 것
 
@@ -76,6 +102,14 @@ Perplexity 도움말 '어떤 요금제가 맞을까(Which Perplexity Subscriptio
 
 아닙니다. 학생 할인은 perplexity.ai 웹 결제에만 적용되고 앱스토어, 구글 플레이, PayPal 결제에는 적용되지 않습니다.
 
+**Max는 Pro와 무엇이 다른가요?**
+
+도움말 비교표에서 Max는 Pro 검색·리서치·브라우저 에이전트·파일 만들기 한도가 '고급 사용' 기준으로 더 크고, 지원이 '전담'입니다. 새 기능을 먼저 써 볼 수 있고, Max 연간 결제는 perplexity.ai 웹에서만 됩니다.
+
+**무료에서도 질문이 AI 학습에 쓰이지 않게 할 수 있나요?**
+
+도움말 비교표에서 '학습 제외 선택 가능'은 Pro·Education Pro·Max에만 표시돼 있고, 무료는 '표준'으로 적혀 있습니다.
+
 **무료 체험이 끝나면 자동으로 결제되나요?**
 
 체험이 끝나기 전에 해지하지 않으면 선택한 요금제의 정상 가격으로 자동 갱신된다고 결제 도움말은 안내합니다.
@@ -85,13 +119,14 @@ Perplexity 도움말 '어떤 요금제가 맞을까(Which Perplexity Subscriptio
 - 퍼플렉시티 무료 요금제는 기본 검색이 사실상 무제한이고, Pro 검색은 하루 3번, 리서치는 한 달 1번입니다.
 - 퍼플렉시티 Pro는 Pro 검색과 리서치 한도를 주간·월간 단위로 늘리고, 고급 모델 선택·이미지 생성·출처 10배를 제공합니다.
 - 퍼플렉시티 Education Pro는 월 10달러로, SheerID 인증 후 perplexity.ai 웹 결제에서만 할인이 적용됩니다.
+- 무료는 고급 모델·이미지 생성·파일 만들기·브라우저 에이전트를 쓸 수 없고, AI 학습 제외 선택은 유료 요금제에만 표시돼 있습니다.
 
 ## 참고한 자료
 
-- [Which Perplexity Subscription Plan is right for you?](https://www.perplexity.ai/help-center/en/articles/11187416-which-perplexity-subscription-plan-is-right-for-you) — Perplexity Help Center, 확인일 2026-11-29
+- [Which Perplexity Subscription Plan is right for you?](https://www.perplexity.ai/help-center/en/articles/11187416-which-perplexity-subscription-plan-is-right-for-you) — Perplexity Help Center, 확인일 2026-11-29·2026-12-09(4개 요금제 비교표 재확인)
 - [What is Perplexity Pro?](https://www.perplexity.ai/help-center/en/articles/10352901-what-is-perplexity-pro) — Perplexity Help Center, 2026-11-19 수정, 확인일 2026-11-29
-- [What is Education Pro?](https://www.perplexity.ai/help-center/en/articles/12590157-what-is-education-pro) — Perplexity Help Center, 2026-11-18 수정, 확인일 2026-11-29
+- [What is Education Pro?](https://www.perplexity.ai/help-center/en/articles/12590157-what-is-education-pro) — Perplexity Help Center, 2026-11-18 수정, 확인일 2026-12-09
 - [Billing FAQ for Pro Plan Subscribers](https://www.perplexity.ai/help-center/en/articles/10353002-billing-faq-for-pro-plan-subscribers) — Perplexity Help Center, 확인일 2026-11-29
 - 사진 일부: Pixabay (무료 이용 허가 이미지)
 
-정보 기준일: 2026-11-29. 한도와 가격은 Perplexity 정책에 따라 바뀔 수 있습니다.
+정보 기준일: 2026-12-09. 한도와 가격은 Perplexity 정책에 따라 바뀔 수 있습니다.
