@@ -1,7 +1,7 @@
 ---
 title: "제미나이 Gem 삭제, 12월 17일 전에 스킬로 옮기는 법"
 date: 2026-12-05T09:30:00
-updated: 2026-12-05T09:30:00
+updated: 2026-12-10T02:45:00
 category: "AI"
 description: "제미나이 Gem이 스킬(Skills)로 바뀌면서 개인 계정의 Gem은 2026년 12월 17일 삭제된다고 보도됐습니다. 바뀌는 점, 회사·학교 계정 일정, 삭제 전에 백업할 것을 정리했습니다."
 affiliate: false
@@ -10,9 +10,16 @@ keyword: "제미나이 Gem 스킬"
 related: "Gemini Gems 종료, 제미나이 스킬 만들기, Gem 백업, Gemini Skills 사용법, 제미나이 맞춤 지시"
 intent: "문제 해결형"
 type: "정리"
-basis: "구글 워크스페이스 고객센터(2026-11-09 갱신)·9to5Google·Android Authority·Gadget Hacks 보도"
+basis: "구글 워크스페이스 고객센터(2026-11-09 갱신)·9to5Google·Android Authority(11-17 스킬 파일·공유 추가)·ZDNet·Gadget Hacks 보도"
 ---
 ==제미나이(Gemini)의 Gem은 '스킬(Skills)'로 바뀌고 있고, 개인 구글 계정의 Gem은 2026년 12월 17일 완전히 삭제된다고 보도됐습니다.== 자동으로 스킬로 옮겨진다고 해도 일부 파일은 넘어가지 않을 수 있으니, 그 전에 Gem의 지시문과 첨부 파일을 따로 저장해 두는 것이 안전합니다.
+
+## 30초 요약
+
+- 개인 계정 Gem은 11월 17일부터 **읽기 전용**, **12월 17일 완전 삭제**됩니다(ZDNet은 접근 가능한 마지막 날을 12월 16일로 표기).
+- 지시문·설명·공유 권한·지원되는 지식 파일은 비활성 **초안 스킬**로 자동 이전되고, 직접 검토·활성화해야 합니다.
+- 11월 17일부터 스킬에도 **최대 100MB 파일 첨부**와 웹에서 **보기·편집 권한 공유**가 추가됐습니다(Android Authority·ZDNet).
+- 회사 계정은 2027년 3월, 교육용 계정은 2027년 6월 이후 종료로 일정이 다릅니다.
 
 ![책상 위에 놓인 노트북과 메모장](/images/gemini-gems-to-skills-december-17-p3-desk.webp)
 
@@ -40,9 +47,29 @@ basis: "구글 워크스페이스 고객센터(2026-11-09 갱신)·9to5Google·A
 | 여러 개 함께 쓰기 | 한 번에 하나 | 한 질문에 여러 개 조합 |
 | 저장 형식 | 제미나이 안에서만 | 마크다운 기반 SKILL.md 형식 |
 
-구글 고객센터는 스킬이 공개 표준인 SKILL.md 형식을 써서 지시문을 일반 텍스트로 만들고 옮길 수 있다고 설명합니다. 9to5Google은 Gem이 기본 도구(이미지 만들기, 캔버스)를 지정하거나 링크로 공유하는 기능이 있었다고 전했는데, 구글 고객센터 문서 기준으로 제미나이 앱의 스킬 공유와 구글 드라이브 파일 연결은 '곧 제공' 단계입니다.
+구글 고객센터는 스킬이 공개 표준인 SKILL.md 형식을 써서 지시문을 일반 텍스트로 만들고 옮길 수 있다고 설명합니다. 9to5Google은 Gem이 기본 도구(이미지 만들기, 캔버스)를 지정하거나 링크로 공유하는 기능이 있었다고 전했는데, 11월 17일 Gem 종료가 시작되면서 스킬에도 이 두 기능이 들어왔습니다. 아래에서 자세히 봅니다.
 
 ![스마트폰 화면을 손가락으로 누르는 모습](/images/gemini-gems-to-skills-december-17-p1-phone.webp)
+
+## 11월 17일 스킬에 추가된 기능 (파일 첨부·공유)
+
+Android Authority와 ZDNet은 11월 17일 Gem 종료 시작과 함께 구글이 스킬에 파일 첨부와 공유 기능을 넣었다고 전했습니다.
+
+| 기능 | 내용 | 주의할 점 |
+| --- | --- | --- |
+| 파일 첨부 | 구글 드라이브·제미나이 노트북·구글 포토·내 기기 파일, **최대 100MB** | 드라이브·노트북 파일은 실시간 반영돼 항상 최신본을 참고 |
+| 공유 | 제미나이 웹 '맞춤설정 > 스킬'에서 **보기 / 편집** 권한 지정 | 모바일 앱에서는 아직 공유 불가, 첨부한 드라이브 파일 권한은 따로 줘야 함 |
+| 받는 사람 | 이메일 알림 → 검토 후 설치 → 자동 실행 또는 @이름으로 호출 | — |
+
+ZDNet에 따르면 스킬은 개수 제한 없이 만들 수 있지만 **동시에 켜 둘 수 있는 것은 100개**입니다.
+
+Android Authority는 Gem에서 되던 일부가 스킬에서는 빠진다고 정리했습니다. 이런 Gem이라면 12월 17일 전에 파일을 꼭 내려받으세요.
+
+- 첨부 합계 100MB를 넘는 지식 파일
+- 지원하지 않는 형식: GitHub 파일, 오디오, 동영상, 압축 파일, 구형 오피스 파일(.doc·.xls·.ppt)
+- 스킬 안에서 아직 안 되는 도구: 캔버스, 딥 리서치, 가이드 학습, 동영상·음악 생성
+
+**판단 예시:** 지시문과 PDF 2개(합계 20MB)만 쓰는 Gem은 자동 이전으로 충분합니다. 반면 .xls 파일과 녹음 파일을 붙여 둔 Gem은 파일이 빠지므로, 원본을 내려받아 .xlsx로 바꾸거나 텍스트로 정리한 뒤 스킬에 다시 첨부해야 합니다.
 
 ## 자동으로 옮겨질 때 남는 것과 주의할 점
 
@@ -84,6 +111,14 @@ basis: "구글 워크스페이스 고객센터(2026-11-09 갱신)·9to5Google·A
 
 채팅창에 / 또는 @를 입력하고 스킬 이름을 적으면 됩니다. 한 질문에 여러 스킬을 함께 쓸 수도 있습니다.
 
+**스킬을 다른 사람과 공유할 수 있나요?**
+
+네. 11월 17일부터 제미나이 웹의 맞춤설정 > 스킬에서 보기 또는 편집 권한으로 공유할 수 있습니다. 모바일 앱에서는 아직 공유할 수 없고, 스킬에 붙인 드라이브 파일은 권한을 따로 줘야 합니다.
+
+**스킬에 붙일 수 있는 파일 크기는요?**
+
+보도 기준 최대 100MB입니다. 구형 오피스 파일, 오디오·동영상, 압축 파일은 지원되지 않으니 미리 형식을 바꾸거나 내려받아 두세요.
+
 **회사 계정도 12월 17일에 Gem이 사라지나요?**
 
 아닙니다. 구글 고객센터 문서 기준으로 비즈니스·엔터프라이즈 계정은 2027년 3월 1일 이후, 교육용 계정은 2027년 6월 1일 이후입니다.
@@ -92,6 +127,7 @@ basis: "구글 워크스페이스 고객센터(2026-11-09 갱신)·9to5Google·A
 
 - 제미나이 Gem은 스킬로 바뀌고 있으며, 개인 구글 계정의 Gem은 2026년 12월 17일 삭제된다고 더버지 인용 보도가 전했습니다.
 - 구글 고객센터 문서에 따르면 자동 이전된 Gem은 비활성 초안 스킬이 되어, 만든 사람이 검토하고 활성화해야 쓸 수 있습니다.
+- 11월 17일부터 스킬에도 최대 100MB 파일 첨부와 보기·편집 공유가 추가됐지만, 구형 오피스·오디오·동영상 파일은 빠지니 미리 내려받으세요.
 - 구글 워크스페이스 비즈니스·엔터프라이즈 계정은 2027년 3월 1일 이후, 교육용 계정은 2027년 6월 1일 이후에 Gem이 종료됩니다.
 
 ## 참고한 자료
@@ -99,7 +135,9 @@ basis: "구글 워크스페이스 고객센터(2026-11-09 갱신)·9to5Google·A
 - [About the transition from Gems to skills](https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/about-the-transition-to-skills?hl=en) — 구글 워크스페이스 고객센터, 2026-11-09 갱신, 확인일 2026-12-05
 - [Gemini app replacing Gems with skills in November](https://9to5google.com/?p=731739) — 9to5Google, 2026-09-27, 확인일 2026-12-05
 - [Google maps out transition plan to replace Gemini Gems with Skills](https://www.androidauthority.com/gemini-gems-phase-out-timeline-3717503/) — Android Authority, 2026-09-30, 확인일 2026-12-05
+- [Google adds file attachments and sharing to Gemini Skills as Gems retire starting today](https://www.androidauthority.com/google-gemini-skills-file-attachments-sharing-gems-retire-3735963/) — Android Authority, 2026-11-17, 확인일 2026-12-10
+- [Goodbye, Gemini Gems: How to use Google's new Skills – and share them](https://www.zdnet.com/business/gemini-gems-google-skills-transition/) — ZDNet, 2026-11-17, 확인일 2026-12-10
 - [Gemini Gems to Skills Migration: How to Audit Before the December 17 Deadline](https://android.gadgethacks.com/news/gemini-gems-to-skills-migration-how-to-audit-before-dec-17/) — Gadget Hacks(더버지 보도 인용), 2026-12-04 갱신, 확인일 2026-12-05
 - 사진 일부: Pixabay (무료 이용 허가 이미지)
 
-정보 기준일: 2026년 12월 5일. 구글이 일정을 바꿀 수 있으니 제미나이 앱 안내를 함께 확인하세요.
+정보 기준일: 2026년 12월 10일. 구글이 일정을 바꿀 수 있으니 제미나이 앱 안내를 함께 확인하세요.
