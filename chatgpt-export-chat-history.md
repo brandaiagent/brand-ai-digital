@@ -1,7 +1,7 @@
 ---
 title: "ChatGPT 대화 내보내기 방법, 링크 24시간과 계정 옮기기"
 date: 2026-11-29T08:55:00
-updated: 2026-11-29T08:55:00
+updated: 2026-12-10T03:15:00
 category: "AI"
 description: "ChatGPT 대화 기록은 설정의 데이터 제어에서 내보내기를 요청하면 최대 7일 안에 ZIP 링크로 옵니다. 링크 24시간 기한, 파일 여는 법, 다른 계정으로 옮길 때 안 되는 것까지 OpenAI 도움말 기준으로 정리했습니다."
 affiliate: false
@@ -10,9 +10,16 @@ keyword: "ChatGPT 대화 내보내기"
 related: "ChatGPT 대화 기록 백업, 챗GPT 데이터 내보내기, conversations.json, ChatGPT 계정 옮기기, ChatGPT 내보내기 안 옴"
 intent: "문제 해결형"
 type: "정리"
-basis: "OpenAI Help Center 자료"
+basis: "OpenAI Help Center 'Exporting your ChatGPT history and data'(2026-12-10 재확인)·'Transfer exported conversations'·'Custom GPT retirement and migration FAQ'"
 ---
 ChatGPT 대화 기록은 ==설정 → 데이터 제어 → 데이터 내보내기==에서 요청하면 이메일이나 문자로 ZIP 파일 다운로드 링크가 옵니다. OpenAI 도움말 기준으로 내보내기는 최대 7일까지 걸릴 수 있고, 설정에서 요청한 경우 링크는 받은 뒤 24시간이 지나면 만료됩니다.
+
+## 30초 요약
+
+- 경로: 설정 → 데이터 제어 → 데이터 내보내기 → 내보내기 확인. Free·Go·Plus·Pro에서 됩니다.
+- 도착까지 **최대 7일**, 받은 링크는 **24시간** 뒤 만료되고 요청한 계정으로 로그인한 채 받아야 합니다.
+- 다른 계정으로 대화 목록을 옮기는 기능은 없고, `conversations.json`을 참고 자료로 올리는 것까지만 됩니다.
+- 맞춤형 GPT가 **2026년 12월 11일** 종료되니, GPT를 만들어 썼다면 그 전에 내보내기와 지시문 백업을 함께 해 두세요.
 
 ## ChatGPT 대화 내보내기, 어디서 누르나
 
@@ -58,6 +65,27 @@ OpenAI 설명에 따르면 이 보기 화면은 파일을 브라우저 안에서
 
 파일이 너무 커서 올라가지 않으면 번호가 붙은 JSON 파일을 하나씩 올리거나, 필요한 대화만 골라 올리라고 안내합니다. 계정을 정리할 때는 Plus·Pro 구독이 남은 계정이 없는지도 같이 확인해야 이중 결제를 막을 수 있습니다.
 
+## 기한 한눈에 보기
+
+| 단계 | 기한·조건 (OpenAI 도움말, 2026-12-10 확인) |
+| --- | --- |
+| 요청 | 로그인 상태에서만, 처리 중인 요청이 있으면 끝난 뒤 다시 요청 |
+| 도착 | 메일 또는 문자, 최대 7일 |
+| 다운로드 링크 | 받은 뒤 24시간 (개인정보 포털 요청은 알림에 적힌 기한) |
+| 받는 조건 | 요청한 계정과 같은 계정으로 로그인 |
+
+**계산 예시:** 12월 1일 오전에 요청했다면 늦어도 12월 8일까지 메일이 옵니다. 12월 8일 오후 3시에 메일을 받았다면 12월 9일 오후 3시 전에 내려받아야 하고, 그 뒤에는 처음부터 다시 요청해야 합니다. 그래서 계정 정리나 이전 일정이 정해져 있다면 **최소 8일 전**에는 요청해 두는 편이 안전합니다.
+
+## 연말에 같이 챙길 백업 일정
+
+| 날짜 | 일어나는 일 | 미리 할 일 |
+| --- | --- | --- |
+| 2026-12-11 | ChatGPT 맞춤형 GPT 종료(OpenAI 도움말) | GPT 지시문·지식 파일 백업 또는 플러그인으로 이전 |
+| 2026-12-17 | 제미나이 개인 계정 Gem 삭제 | [제미나이 Gem을 스킬로 옮기는 법](/p/gemini-gems-to-skills-december-17/) 참고 |
+| 2027-02-20 | 개인정보 본인전송요구권 민간 전 분야 확대 | [내 개인정보 다른 회사로 옮기기](/p/personal-data-transfer-right-february-2027/) 참고 |
+
+OpenAI 도움말에 따르면 맞춤형 GPT와 나눈 기존 대화는 종료 뒤에도 기록에 남지만, GPT 자체와 GPT 페이지에는 들어갈 수 없게 됩니다. 내보내기 ZIP에는 대화 기록과 계정 데이터가 담기므로, GPT 설정 화면의 지시문은 따로 복사해 두는 것이 확실합니다.
+
 ## 내보내기가 안 올 때 확인할 것
 
 - **7일이 안 지났다면 기다리기:** 최대 7일까지 걸릴 수 있습니다. 메일의 스팸함·프로모션함, 전화번호로 가입했다면 문자를 확인합니다.
@@ -87,6 +115,14 @@ OpenAI 설정의 내보내기는 계정 데이터 전체를 ZIP으로 받는 방
 
 ChatGPT Business, Enterprise 워크스페이스는 설정에서 직접 내보내기가 되지 않습니다. 워크스페이스 관리자에게 요청해야 합니다.
 
+**받은 ZIP 파일 압축이 안 풀려요.**
+
+OpenAI 도움말은 개인 계정 설정에서 요청한 ZIP이 풀리지 않으면, 그 내보내기가 끝난 뒤 개인정보 포털(Privacy Portal)에서 'Make a Privacy Request' → 'I have a consumer ChatGPT account' → 'Download my data' 순서로 다시 요청해 보라고 안내합니다.
+
+**맞춤형 GPT 대화도 내보내기에 들어가나요?**
+
+내보내기는 계정의 대화 기록을 받는 기능이라 GPT와 나눈 대화도 기록으로 남습니다. 다만 GPT의 지시문·설정은 12월 11일 종료 전에 따로 복사하거나 플러그인으로 옮겨 두세요.
+
 **내보낸 파일을 다른 계정에 올리면 예전처럼 대화 목록이 생기나요?**
 
 생기지 않습니다. 새 대화 하나에 파일이 참고 자료로 올라갈 뿐, 예전 대화가 사이드바에 따로 복원되지는 않습니다.
@@ -96,11 +132,13 @@ ChatGPT Business, Enterprise 워크스페이스는 설정에서 직접 내보내
 - ChatGPT 대화 기록은 설정 → 데이터 제어 → 데이터 내보내기에서 요청하며, OpenAI 도움말 기준 최대 7일 안에 메일이나 문자로 ZIP 링크가 옵니다.
 - 설정에서 요청한 ChatGPT 내보내기 링크는 받은 뒤 24시간이 지나면 만료되고, 요청한 계정에 로그인한 상태로 받아야 합니다.
 - 내보낸 conversations.json을 다른 계정에 올리면 참고 자료로만 쓰이며, 계정 합치기나 대화 목록 복원은 지원되지 않습니다.
+- 일정이 정해진 계정 정리는 최소 8일 전에 요청하고, 12월 11일 맞춤형 GPT 종료 전에는 GPT 지시문도 따로 백업하세요.
 
 ## 참고한 자료
 
-- [Exporting your ChatGPT history and data](https://help.openai.com/en/articles/7260999-how-do-i-export-my-chatgpt-history-and-data) — OpenAI Help Center, 확인일 2026-11-29
+- [Exporting your ChatGPT history and data](https://help.openai.com/en/articles/7260999-how-do-i-export-my-chatgpt-history-and-data) — OpenAI Help Center, 확인일 2026-12-10
+- [Custom GPT retirement and migration FAQ](https://help.openai.com/en/articles/20001519-custom-gpt-retirement-and-migration-faq) — OpenAI Help Center, 확인일 2026-12-10
 - [Transfer exported conversations between ChatGPT accounts](https://help.openai.com/en/articles/9106926) — OpenAI Help Center, 확인일 2026-11-29
 - 사진 일부: Pixabay (무료 이용 허가 이미지)
 
-정보 기준일: 2026-11-29. 메뉴 이름과 지원 요금제는 OpenAI 업데이트에 따라 바뀔 수 있습니다.
+정보 기준일: 2026-12-10. 메뉴 이름과 지원 요금제는 OpenAI 업데이트에 따라 바뀔 수 있습니다.
