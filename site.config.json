@@ -1,24 +1,24 @@
 {
   "siteUrl": "https://digital.brandaihub.com",
   "name": "Brand Ai Digital",
-  "description": "AI 서비스 소개와 비교, 업무 자동화, 디지털 상품과 전자책 활용 정보를 정리하는 블로그, Brand Ai Digital입니다.",
+  "description": "ChatGPT·Claude·Gemini 요금제와 사용법, 개인정보 유출 대응처럼 디지털 생활에 필요한 정보를 공식 안내로 확인해 정리하는 블로그, Brand Ai Digital입니다.",
   "affiliateNotice": "이 글에는 제휴 링크가 포함되어 있으며, 링크를 통한 구매나 가입 등에 따라 Brand Ai Digital이 수수료를 받습니다.",
   "defaultCategory": "AI",
   "footerTagline": "AI 도구와 디지털 상품 정보",
-  "homeOgTitleSuffix": "AI·전자책",
+  "homeOgTitleSuffix": "AI·보안",
   "heroTitleHtml": "AI를 업무에,<br>디지털 상품을 일상에.",
-  "heroDesc": "Brand Ai Digital이 AI 도구와 전자책 활용법을 직접 확인한 내용 위주로 정리합니다.",
+  "heroDesc": "Brand Ai Digital이 AI 도구와 디지털 서비스 활용법을 직접 확인한 내용 위주로 정리합니다.",
   "githubRepo": "brandaiagent/brand-ai-digital",
   "aboutParagraphs": [
-    "Brand Ai Digital은 AI 서비스 소개와 비교, 업무 자동화, 디지털 상품과 전자책 활용 정보를 정리하는 블로그입니다.",
-    "직접 써 본 내용과 공개된 자료로 확인한 내용을 구분해서 씁니다."
+    "Brand Ai Digital은 AI 서비스 요금제와 사용법, 개인정보 유출 대응, 디지털 서비스 혜택을 공식 안내와 회사 공지로 확인해 정리하는 블로그입니다.",
+    "공식 자료로 확인한 내용만 쓰고, 직접 사용해 본 경우에만 그렇게 밝힙니다."
   ],
   "editorialPoints": [
     "AI 도구와 전자책은 공식 소개 페이지와 서비스 약관을 확인해 정리합니다.",
     "가격과 기능은 서비스 사정에 따라 바뀔 수 있어, 글을 쓴 시점의 정보임을 밝힙니다."
   ],
   "policyDate": "2026.12.01",
-  "hasAffiliate": true,
+  "hasAffiliate": false,
   "analytics": "",
   "contactEmail": "kwon0742@naver.com",
   "redirectHosts": [
@@ -28,6 +28,7 @@
   "aboutTopics": [
     "AI 요금제 비교: ChatGPT, Claude, Gemini, Perplexity 등 공식 안내 기준",
     "AI 활용과 보안: 대화 기록 관리, 학습 설정, 프롬프트 인젝션",
+    "개인정보 유출 대응: 회사 공지·정부 발표 기준 확인 방법과 문의처",
     "디지털 혜택: 전자책·구독 서비스 프로모션"
   ],
   "operatorName": "권지훈",
@@ -79,6 +80,57 @@
     {
       "q": "틀린 내용을 발견하면 어디로 알리나요?",
       "a": "사이트 아래쪽 문의 페이지의 메일이나 양식으로 알려 주시면 확인 후 고치고 수정한 날짜를 남깁니다."
+    }
+  ],
+  "aboutSections": [
+    {
+      "h": "요금·보안 글은 이렇게 만듭니다",
+      "p": [
+        "AI 서비스 요금과 한도는 각 회사의 공식 요금 페이지와 도움말을 기준으로 하고, 확인한 날짜를 적습니다. 개인정보 유출 글은 해당 회사의 공지와 개인정보보호위원회 등 정부 발표를 먼저 확인하고, 피해 확인 방법과 문의처를 공지 원문 그대로 옮깁니다.",
+        "요금이나 공지가 바뀌면 글을 고치고 수정일을 바꿉니다."
+      ]
+    },
+    {
+      "h": "정보 기준일과 수정",
+      "p": [
+        "바뀔 수 있는 정보는 글마다 기준일을 적습니다. 글별 근거 종류, 원문 출처 수, 기준일은 신뢰 데이터 센터에서 한 번에 볼 수 있습니다."
+      ],
+      "links": [
+        [
+          "/trust/",
+          "신뢰 데이터 센터",
+          "글별 근거·출처·기준일"
+        ]
+      ]
+    },
+    {
+      "h": "광고와 제휴",
+      "p": [
+        "이 사이트에는 제휴 링크를 넣지 않습니다. 운영비는 Google AdSense 광고로 충당합니다."
+      ]
+    },
+    {
+      "h": "함께 운영하는 사이트",
+      "p": [
+        "분야별로 사이트를 나눠 운영합니다."
+      ],
+      "links": [
+        [
+          "https://brandaihub.com/",
+          "Brand Ai Hub",
+          "생활가전 고르는 기준·생활 안전 (일부 글에 제휴 링크가 있으며, 글 맨 위에 표시)"
+        ],
+        [
+          "https://edu.brandaihub.com/",
+          "Brand Ai Edu",
+          "시험 일정·입시·교육 제도"
+        ],
+        [
+          "https://sports.brandaihub.com/",
+          "Brand Ai Sports",
+          "야구 기록 계산법·계약·리그 제도"
+        ]
+      ]
     }
   ]
 }
