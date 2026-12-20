@@ -1,7 +1,7 @@
 ---
 title: "제미나이 학생 1년 무료, 12월 31일까지 신청 조건과 자동결제 주의점"
 date: 2026-12-03T10:10:00
-updated: 2026-12-07T15:30:00
+updated: 2026-12-20T17:40:00
 category: "AI"
 description: "구글은 만 18세 이상 대학생에게 Google AI Plus(월 7,500원) 학생 요금제를 1년 무료로 제공합니다. 2026년 12월 31일까지 신청해야 하고, 결제 수단 등록이 필요해 해지하지 않으면 1년 뒤 자동 결제됩니다. 대상·혜택·신청 전 확인할 점을 공식 페이지 기준으로 정리했습니다."
 affiliate: false
@@ -10,14 +10,14 @@ keyword: "제미나이 학생 무료"
 related: "제미나이 학생, 구글 AI 플러스 학생, 제미나이 대학생 무료, 구글 AI 학생 요금제, 제미나이 할인"
 intent: "정보 탐색형"
 type: "정리"
-basis: "Google Gemini 학생 페이지(2026-12-07 재확인)·Google One 요금제 페이지"
+basis: "Google Gemini 학생 페이지(2026-12-20 재확인)·Google One 요금제 페이지"
 ---
 구글 제미나이(Gemini)는 ==만 18세 이상 대학생에게 Google AI Plus 학생 요금제를 1년간 무료로== 제공하고 있습니다. 구글 공식 학생 페이지에는 ==2026년 12월 31일까지 사용(신청)하라==고 적혀 있어, 이번 달이 사실상 마지막 기회입니다. 단, 가입할 때 결제 수단을 등록해야 하고, 해지하지 않으면 무료 기간이 끝난 뒤 ==월 7,500원이 자동 청구==됩니다. 아래는 구글 공식 페이지에서 확인한 내용이며, 2026년 12월 7일에 다시 열어 조건이 그대로인 것을 확인했습니다.
 
 > **30초 요약**
 > - 대상: 만 18세 이상 대학생(2025년 AI Pro 체험이 끝난 학생도 가능), 매년 자격 재확인
 > - 혜택: Google AI Plus 1년 무료(정가 월 7,500원 × 12 = **90,000원어치**), 사용량 2배, 저장공간 400GB
-> - 마감: **2026년 12월 31일**(12월 7일 기준 24일 남음)
+> - 마감: **2026년 12월 31일**(12월 20일 기준 11일 남음, 아래 계산기로 오늘 기준 확인)
 > - 주의: 결제 수단 등록 필수, 취소하지 않으면 1년 뒤 **월 7,500원 자동 청구**
 
 ## 누가 받을 수 있나
@@ -73,6 +73,40 @@ basis: "Google Gemini 학생 페이지(2026-12-07 재확인)·Google One 요금�
 
 구글은 Gemini가 "단순히 답을 생성하는 것이 아니라 더 효과적인 학습을 지원하도록" 설계됐다고 설명합니다. 과제를 대신 써 주는 도구로 쓰기보다, 올린 자료를 바탕으로 퀴즈·요약을 만들어 복습하는 데 쓰는 것이 학교 규정과도 덜 부딪힙니다.
 
+## 직접 계산: 마감까지 남은 날과 해지 알림 날짜
+
+가입할 날짜를 넣으면 오늘 기준 마감까지 남은 날, 1년 무료가 끝나는 날, 그 전에 해지 여부를 정할 알림 날짜(종료 한 달 전·일주일 전)를 계산합니다. 무료 기간은 가입일부터 1년으로 보고 계산한 참고값이며, 실제 첫 청구일은 Google 계정의 구독 화면에 표시되는 날짜가 기준입니다.
+
+<div class="calc" id="gm-tool" style="border:1px solid #ddd;border-radius:4px;padding:16px;margin:16px 0;background:#f5f7fb">
+<p style="margin:0 0 10px"><b>가입(예정)일</b> <input id="gm-d" type="date" style="padding:4px;font-size:15px"></p>
+<div id="gm-out" style="background:#fff;border-radius:4px;padding:12px;line-height:1.7"></div>
+</div>
+<script>(function(){
+var d=document.getElementById('gm-d'),o=document.getElementById('gm-out');
+var k=new Date(Date.now()+9*3600*1000);
+function pad(n){return n<10?'0'+n:''+n;}
+function iso(t){return t.getUTCFullYear()+'-'+pad(t.getUTCMonth()+1)+'-'+pad(t.getUTCDate());}
+function kr(t){return t.getUTCFullYear()+'년 '+(t.getUTCMonth()+1)+'월 '+t.getUTCDate()+'일';}
+var today=Date.UTC(k.getUTCFullYear(),k.getUTCMonth(),k.getUTCDate());
+d.value=iso(new Date(today));
+var end=Date.UTC(2026,11,31);
+function run(){
+var a=d.value.split('-');if(a.length<3){return;}
+var j=Date.UTC(+a[0],+a[1]-1,+a[2]);
+var left=Math.round((end-today)/86400000);
+var h='';
+if(left<0){h+='<b>신청 마감(2026년 12월 31일)이 지났습니다.</b> 공식 페이지에서 연장 여부를 확인하세요.<br>';}
+else{h+='신청 마감까지 <b>'+(left>0?left+'일':'오늘이 마지막 날')+'</b> 남음<br>';}
+if(j>end){h+='<span style="color:#c92a2a">입력한 날짜는 마감(12월 31일) 뒤라 신청할 수 없습니다.</span>';o.innerHTML=h;return;}
+var fe=new Date(Date.UTC(+a[0]+1,+a[1]-1,+a[2]));
+var m1=new Date(Date.UTC(+a[0]+1,+a[1]-2,+a[2]));
+var w1=new Date(fe.getTime()-7*86400000);
+h+='무료 기간 끝(참고) <b>'+kr(fe)+'</b> 무렵<br>해지 여부 알림 1차 <b>'+kr(m1)+'</b> · 2차 <b>'+kr(w1)+'</b><br><span style="font-size:14px;color:#555">해지하지 않으면 그 뒤 월 7,500원이 청구됩니다. 한 해 유지하면 90,000원입니다.</span>';
+o.innerHTML=h;
+}
+d.addEventListener('change',run);run();
+})();</script>
+
 ## 신청 전 꼭 확인할 3가지
 
 1. **결제 수단 등록이 필수입니다.** 무료지만 카드 등 유효한 결제 수단을 등록해야 가입됩니다.
@@ -109,7 +143,7 @@ basis: "Google Gemini 학생 페이지(2026-12-07 재확인)·Google One 요금�
 
 **12월 31일이 지나면 다시 신청할 수 없나요?**
 
-12월 7일 확인한 공식 페이지에는 "2026년 12월 31일까지 사용하세요"라고만 적혀 있고, 이후 연장 여부는 나와 있지 않습니다. 받을 생각이라면 마감 전에 신청을 끝내는 편이 안전합니다.
+12월 20일 다시 확인한 공식 페이지에도 "2026년 12월 31일까지 사용하세요"라고만 적혀 있고, 이후 연장 여부는 나와 있지 않습니다. 받을 생각이라면 마감 전에 신청을 끝내는 편이 안전합니다.
 
 **혜택 신청이 안 되면 어디에 물어보나요?**
 
@@ -127,8 +161,8 @@ Gmail, Google Drive, Google 포토에서 함께 쓰는 클라우드 저장공간
 
 ## 참고한 자료
 
-- [Google Gemini 학생 요금제](https://gemini.google/kr/students/?hl=ko) — Google, 확인일 2026-12-07
+- [Google Gemini 학생 요금제](https://gemini.google/kr/students/?hl=ko) — Google, 확인일 2026-12-20
 - [Google AI 요금제](https://one.google.com/intl/ko_kr/about/google-ai-plans/) — Google One, 확인일 2026-12-03
 - 사진 일부: Pixabay (무료 이용 허가 이미지)
 
-정보 기준일: 2026-12-07. 학생 혜택의 대상·기간·가격은 구글 사정에 따라 바뀔 수 있으니 신청 전 공식 페이지를 다시 확인해 주세요.
+정보 기준일: 2026-12-20(마감·자동 청구 문구 재확인, 해지 알림 계산기 추가). 학생 혜택의 대상·기간·가격은 구글 사정에 따라 바뀔 수 있으니 신청 전 공식 페이지를 다시 확인해 주세요.
