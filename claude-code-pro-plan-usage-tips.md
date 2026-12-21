@@ -1,7 +1,7 @@
 ---
 title: "클로드 코드 Pro 요금제로 쓰는 법과 사용량 아끼는 5가지"
 date: 2026-12-02T20:55:00
-updated: 2026-12-07T21:40:00
+updated: 2026-12-21T13:05:00
 category: "AI"
 description: "클로드 코드(Claude Code)는 Pro·Max·Ultra 구독으로 쓸 수 있고, 사용량은 claude.ai와 같은 한도를 나눠 씁니다. 연결 방법, API 키가 있으면 요금이 따로 나가는 함정, 모델별 선택 기준표, 한도를 늦추는 습관 5가지를 Anthropic 공식 도움말 기준으로 정리했습니다."
 affiliate: false
@@ -33,6 +33,22 @@ basis: "Claude Help Center 자료"
 예전에 API를 시험하려고 키를 넣어 둔 적이 있다면 구독으로 쓰기 전에 그 환경 변수부터 확인하는 것이 좋습니다. 또 Max 요금제에 포함된 월간 API 크레딧은 클로드 코드나 Claude 앱에서는 쓸 수 없다고 도움말은 밝힙니다.
 
 ![클로드 코드 모델별 선택 기준과 사용량 아끼는 습관을 정리한 카드](/images/claude-code-pro-plan-usage-tips-01-guide.webp)
+
+## 요금제별 한도 구조와 '마무리 허용'
+
+2026년 12월 21일 다시 확인한 도움말('Pro, Max, Ultra 요금제로 Claude Code 쓰기')은 요금제마다 한도 구조가 다르다고 적고 있습니다. 모든 한도는 claude.ai 채팅과 클로드 코드가 함께 씁니다.
+
+| 구분 | Pro | Max | Ultra |
+|---|---|---|---|
+| 5시간 세션 한도 | 있음 | 있음 | 인증된 계정은 없음 |
+| 주간 한도 | 있음 | 있음 | 있음 |
+| Fable 모델 별도 주간 한도 | — | 있음 | 있음 |
+| 마무리 허용(wrap-up) | 주간 기간당 최대 1번 | 5시간 한도에 걸릴 때마다(주간 한도 안에서) | 5시간 한도가 없어 해당 없음 |
+| 한도에 걸리면 | Max 업그레이드, 사용량 크레딧, 콘솔 API, 리셋 대기 | Ultra 업그레이드, 사용량 크레딧, 콘솔 API | — |
+
+**마무리 허용**은 5시간 한도에 닿았을 때 클로드 코드가 이미 진행 중인 응답의 한 단계를 끝낼 수 있게 잠깐 더 일하는 기능입니다. 이때 화면에 "Usage limit reached · wrapping up"이 뜹니다. 허용량은 작고 상한이 있으며, 쓴 양은 주간 한도에서 빠집니다. ==한도에 닿은 뒤 새로 보내는 메시지에는 적용되지 않고, 이미 진행 중이던 응답에만 적용됩니다.== 도움말은 이 기능이 순차 적용 중이라 아직 내 계정에는 없을 수 있다고 밝힙니다. Ultra 계정에 임시 한도가 걸린 경우에는 해제될 때까지 Max와 같은 방식으로 작동합니다.
+
+Pro 기준으로 보면 '한 주에 한 번'이라서, 5시간 한도에 자주 걸리는 사람에게는 안전장치보다는 작업이 중간에 끊기지 않게 해 주는 정도로 보는 게 맞습니다. 긴 작업을 시작하기 전에 `/compact`로 대화를 줄여 두는 편이 실제 효과가 큽니다(아래 습관 5가지 참고).
 
 ## 어떤 모델을 고를까: 작업별 선택 기준
 
@@ -109,6 +125,10 @@ basis: "Claude Help Center 자료"
 
 도움말은 Pro, Max, Ultra 구독자가 Claude Code를 쓸 수 있다고 안내합니다. 콘솔 계정으로 API 사용료를 내고 쓰는 방법도 있습니다.
 
+**"Usage limit reached · wrapping up"은 무슨 뜻인가요?**
+
+5시간 한도에 닿았지만 이미 진행 중인 응답의 단계를 마저 끝내는 중이라는 표시입니다. 허용량은 작고, 쓴 만큼 주간 한도에서 빠집니다. Pro는 주간 기간당 최대 1번, Max는 5시간 한도에 걸릴 때마다 적용되며 순차 적용 중입니다(Claude 도움말).
+
 **클로드 코드 사용량은 따로인가요?**
 
 아닙니다. claude.ai, Claude 데스크톱, Claude Code 사용량은 같은 한도에서 함께 빠집니다.
@@ -141,9 +161,9 @@ basis: "Claude Help Center 자료"
 
 ## 참고한 자료
 
-- [Use Claude Code with your Pro, Max, or Ultra plan](https://support.claude.com/en/articles/11145838-using-claude-code-with-your-pro-or-max-plan) — Claude Help Center, 2026-10-30, 확인일 2026-12-02
+- [Use Claude Code with your Pro, Max, or Ultra plan](https://support.claude.com/en/articles/11145838-use-claude-code-with-your-pro-max-or-ultra-plan) — Claude Help Center, 확인일 2026-12-21
 - [Models, usage, and limits in Claude Code](https://support.claude.com/en/articles/14552983-models-usage-and-limits-in-claude-code) — Claude Help Center, 2026-10-27, 확인일 2026-12-07
 - [How do usage and length limits work?](https://support.claude.com/en/articles/11647753-how-do-usage-and-length-limits-work) — Claude Help Center, 확인일 2026-12-02
 - 사진 일부: Pixabay (무료 이용 허가 이미지)
 
-정보 기준일: 2026-12-07. 모델 이름과 한도는 Anthropic 정책에 따라 바뀔 수 있습니다.
+정보 기준일: 2026-12-21. 모델 이름과 한도는 Anthropic 정책에 따라 바뀔 수 있습니다.
