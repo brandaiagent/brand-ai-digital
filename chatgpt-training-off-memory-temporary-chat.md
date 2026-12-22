@@ -1,7 +1,7 @@
 ---
 title: "ChatGPT 대화 학습 끄는 법, 메모리·임시 채팅 차이"
 date: 2026-11-28T21:00:00
-updated: 2026-12-08T20:45:42
+updated: 2026-12-22T21:40:00
 category: "AI"
 description: "ChatGPT 개인 계정은 대화가 모델 학습에 쓰이는 설정이 기본으로 켜져 있습니다. 학습 끄는 법, 메모리 끄기, 임시 채팅의 개인 맞춤 선택과 저장 시 달라지는 점, 상황별로 무엇을 쓸지 OpenAI 고객센터 기준으로 정리했습니다."
 affiliate: false
@@ -100,6 +100,39 @@ OpenAI 고객센터의 임시 채팅 안내(2026년 12월 확인)에 나온 비�
 
 한 가지 알아 둘 점은, 메모리나 개인 맞춤을 꺼도 **드문 고위험 상황에서 쓰이는 제한적인 안전 기능**은 꺼지지 않는다는 것입니다. 고객센터는 이를 개인 맞춤 설정과 별개라고 설명합니다.
 
+## 직접 모아 본 표: 끄거나 지운 뒤 언제 사라지나
+
+12월 22일 OpenAI 고객센터 세 문서(데이터 제어·메모리·임시 채팅)를 다시 열어, 끄거나 지운 뒤 데이터가 어떻게 되는지만 따로 모았습니다.
+
+| 이렇게 하면 | 바로 일어나는 일 | 남는 것·기간 |
+| --- | --- | --- |
+| '모두를 위한 모델 개선' 끄기 | 이후 대화가 학습에 안 쓰임 | 저장된 대화는 지워지지 않고 기록에 그대로 |
+| 대화 보관(Archive) | 사이드바·검색·최근 목록에서 숨김 | 학습 여부는 모델 개선 설정을 그대로 따름 |
+| '채팅 기록 참고(Reference chat history)' 끄기 | 지난 대화에서 기억한 정보를 더 쓰지 않음 | 기억한 정보는 30일 안에 OpenAI 시스템에서 삭제 예정, 원래 대화는 기록에 남음 |
+| '저장된 메모리 참고(Reference saved memories)' 끄기 | 저장된 메모리를 쓰지 않음 | 채팅 기록 참고도 함께 꺼짐 |
+| 저장된 메모리 삭제 | 그 메모리를 더 쓰지 않음 | 삭제 기록(로그)은 안전·디버깅 목적으로 최대 30일 보관될 수 있음 |
+| 임시 채팅 사용 | 기록·메모리·학습에서 빠짐 | 안전 목적상 최대 30일 보관될 수 있음 |
+
+**핵심은 '끄기'와 '지우기'가 다르다는 점입니다.** 학습을 꺼도 대화는 남고, 메모리를 꺼도 지난 대화는 남습니다. 흔적 자체를 없애려면 해당 대화를 직접 삭제해야 합니다.
+
+### 1분 점검: 내 ChatGPT 설정 체크
+
+아래 항목을 앱에서 하나씩 확인하며 체크해 보세요. 체크 결과는 이 페이지에서만 쓰이고 어디에도 저장되지 않습니다.
+
+<div id="gpt-check" style="border:1px solid #d1d5db;border-radius:6px;padding:16px;margin:16px 0;background:#f5f8ff;line-height:1.9">
+<label style="display:block"><input type="checkbox"> 설정 → 데이터 제어 → '모두를 위한 모델 개선' 상태를 확인했다</label>
+<label style="display:block"><input type="checkbox"> 음성 모드를 쓴다면 음성 학습 공유 설정도 따로 확인했다</label>
+<label style="display:block"><input type="checkbox"> 설정 → 개인 맞춤 → 메모리에서 저장된 메모리 목록을 열어 봤다</label>
+<label style="display:block"><input type="checkbox"> 기억되면 곤란한 메모리는 삭제했다</label>
+<label style="display:block"><input type="checkbox"> 민감한 질문은 임시 채팅 + '개인 맞춤 안 함'으로 하기로 정했다</label>
+<div id="gpt-check-out" style="margin-top:8px;font-weight:700"></div>
+</div>
+<script>(function(){
+var box=document.getElementById('gpt-check'),out=document.getElementById('gpt-check-out');if(!box||!out)return;
+var cs=box.querySelectorAll('input[type=checkbox]');
+function draw(){var n=0;cs.forEach(function(c){if(c.checked)n++;});out.textContent=n+' / '+cs.length+' 완료'+(n<cs.length?' — 남은 항목을 마저 확인하세요.':' — 점검 끝!');}
+box.addEventListener('change',draw);draw();})();</script>
+
 ## 상황별로 무엇을 켜고 끌까
 
 | 이런 상황 | 쓸 기능 | 이유 |
@@ -113,6 +146,10 @@ OpenAI 고객센터의 임시 채팅 안내(2026년 12월 확인)에 나온 비�
 개인정보 유출 사고가 났을 때 확인할 것은 [페이코 정보 유출 확인법](/p/payco-data-breach-what-to-check/)에, 내 정보를 다른 서비스로 옮기는 권리는 [개인정보 전송요구권](/p/personal-data-transfer-right-february-2027/)에 정리했습니다.
 
 ## 자주 묻는 질문
+
+**메모리를 끄면 ChatGPT가 기억한 내용은 바로 지워지나요?**
+
+바로는 아닙니다. 고객센터에 따르면 '채팅 기록 참고'를 끄면 지난 대화에서 기억한 정보는 30일 안에 삭제될 예정이고, 원래 대화는 직접 지우기 전까지 기록에 남습니다.
 
 **ChatGPT 무료 사용자도 학습을 끌 수 있나요?**
 
@@ -146,9 +183,9 @@ OpenAI 고객센터의 임시 채팅 안내(2026년 12월 확인)에 나온 비�
 
 ## 참고한 자료
 
-- [Temporary chat in ChatGPT](https://help.openai.com/en/articles/8914046-temporary-chat-faq) — OpenAI 고객센터, 확인일 2026-12-08
-- [Data controls in ChatGPT](https://help.openai.com/en/articles/7730893-data-controls-faq) — OpenAI 고객센터, 확인일 2026-12-08
-- [Memory in ChatGPT](https://help.openai.com/en/articles/8590148-memory-faq) — OpenAI 고객센터, 확인일 2026-12-08
+- [Temporary chat in ChatGPT](https://help.openai.com/en/articles/8914046-temporary-chat-faq) — OpenAI 고객센터, 확인일 2026-12-22
+- [Data controls in ChatGPT](https://help.openai.com/en/articles/7730893-data-controls-faq) — OpenAI 고객센터, 확인일 2026-12-22
+- [Memory in ChatGPT](https://help.openai.com/en/articles/8590148-memory-faq) — OpenAI 고객센터, 확인일 2026-12-22
 - 사진 일부: Pixabay (무료 이용 허가 이미지)
 
-정보 기준일: 2026-12-08. ChatGPT 메뉴 이름과 설정은 자주 바뀌니 앱의 최신 화면을 함께 확인하세요.
+정보 기준일: 2026-12-22(고객센터 3개 문서 재확인, 끄거나 지운 뒤 보관 기간 표와 1분 점검 체크리스트 추가). ChatGPT 메뉴 이름과 설정은 자주 바뀌니 앱의 최신 화면을 함께 확인하세요.
